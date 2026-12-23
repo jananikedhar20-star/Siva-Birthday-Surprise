@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happie Birthday Siva 💛</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap');
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:'Quicksand',sans-serif;
+    background:#fff9e8;
+    color:#74552e;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+button{
+    font-family:inherit;
+    cursor:pointer;
+    border:none;
+    transition:0.2s;
+}
+
+button:active{
+    transform:scale(0.95);
+}
+
+h1,h2,h3{
+    font-family:'Fredoka',sans-serif;
+}
+
+h1{
+    font-size:clamp(2.4rem,7vw,5rem);
+    color:#b77a27;
+}
+
+h2{
+    font-size:clamp(1.8rem,5vw,2.7rem);
+    margin-bottom:15px;
+    color:#a56b24;
+}
+
+p{
+    line-height:1.8;
+}
+
+section{
+    padding:55px 18px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    background:
+    radial-gradient(circle at 15% 20%,#fff0b8,transparent 35%),
+    radial-gradient(circle at 85% 80%,#ffe5a0,transparent 35%),
+    #fff9e8;
+}
+
+.tag{
+    background:#fff;
+    border:1px solid #efd9a4;
+    padding:9px 20px;
+    border-radius:30px;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.subtitle{
+    font-size:1.15rem;
+    margin:15px 0;
+}
+
+.btn{
+    background:#f4c85e;
+    color:#654719;
+    padding:13px 24px;
+    border-radius:30px;
+    font-size:1rem;
+    font-weight:700;
+    margin:8px;
+    box-shadow:0 5px 0 #d6a840;
+}
+
+.btn:hover{
+    background:#ffda79;
+}
+
+.card{
+    background:#fffdf5;
+    border:2px solid #f1dfb1;
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 8px 20px #b58b3a15;
+}
+
+.game-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+    margin-top:25px;
+}
+
+.game-card{
+    background:#fffdf4;
+    border:2px solid #ecd69e;
+    border-radius:25px;
+    padding:25px 12px;
+    box-shadow:0 6px 15px #bd95311a;
+}
+
+.game-icon{
+    font-size:3.5rem;
+    display:block;
+    margin-bottom:10px;
+}
+
+.game-card p{
+    font-size:0.95rem;
+}
+
+.game-panel{
+    display:none;
+    margin:20px auto;
+    max-width:550px;
+}
+
+.game-panel.active{
+    display:block;
+}
+
+.hidden{
+    display:none!important;
+}
+
+.reward{
+    background:#fff0bc;
+    border-radius:16px;
+    padding:18px;
+    margin-top:18px;
+    font-weight:700;
+    display:none;
+}
+
+.timer{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:20px;
+}
+
+.time-box{
+    background:#fff1c7;
+    border-radius:15px;
+    min-width:65px;
+    padding:12px;
+}
+
+.time-box strong{
+    display:block;
+    font-size:1.7rem;
+}
+
+.time-box small{
+    font-size:0.75rem;
+}
+
+.letter{
+    text-align:left;
+    background:#fffdf3;
+    border:2px dashed #d8b66c;
+    transform:rotate(-1deg);
+}
+
+.letter p{
+    margin:12px 0;
+}
+
+.floating{
+    position:fixed;
+    pointer-events:none;
+    z-index:5;
+    animation:floatUp 6s linear forwards;
+}
+
+@keyframes floatUp{
+    from{transform:translateY(0);opacity:1;}
+    to{transform:translateY(-110vh);opacity:0;}
+}
+
+@keyframes bounce{
+    50%{transform:translateY(-8px);}
+}
+
+@keyframes flicker{
+    50%{transform:scale(.8) rotate(8deg);}
+}
+
+/* CAKE */
+
+.cake{
+    position:relative;
+    width:230px;
+    margin:55px auto 25px;
+}
+
+.cake-top{
+    height:35px;
+    background:#fff4d6;
+    border-radius:50% 50% 15% 15%;
+    border:2px solid #dcae69;
+    position:relative;
+    z-index:2;
+}
+
+.cake-body{
+    height:100px;
+    background:repeating-linear-gradient(
+        to bottom,
+        #efc47b 0px,
+        #efc47b 30px,
+        #fff0cb 30px,
+        #fff0cb 40px
+    );
+    border:2px solid #dcae69;
+    border-radius:0 0 20px 20px;
+    margin-top:-6px;
+}
+
+.candle{
+    position:absolute;
+    width:13px;
+    height:40px;
+    background:repeating-linear-gradient(
+        45deg,#e9a6a1 0px,#e9a6a1 6px,#fff 6px,#fff 12px
+    );
+    left:calc(50% - 6px);
+    bottom:calc(100% - 12px);
+    border-radius:4px;
+    z-index:3;
+}
+
+.flame{
+    position:absolute;
+    width:17px;
+    height:25px;
+    background:#ffad30;
+    border-radius:50% 50% 50% 50%;
+    bottom:100%;
+    left:-2px;
+    box-shadow:0 0 20px #ffce54;
+    animation:flicker .6s infinite;
+}
+
+/* MEMORY GAME */
+
+.memory-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin:20px 0;
+}
+
+.memory-tile{
+    aspect-ratio:1;
+    border-radius:14px;
+    background:#f5d581;
+    font-size:clamp(1.5rem,6vw,2.5rem);
+    color:#795523;
+    border:2px solid #e5bd60;
+}
+
+.memory-tile.open{
+    background:#fff7df;
+}
+
+.memory-tile.matched{
+    background:#dce9b5;
+    border-color:#a6c47a;
+}
+
+/* PUZZLE */
+
+.puzzle-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:7px;
+    max-width:310px;
+    margin:20px auto;
+}
+
+.puzzle-tile{
+    aspect-ratio:1;
+    border-radius:12px;
+    font-size:2rem;
+    background:#f5c76b;
+    color:#76521c;
+    border:2px solid #d6a44a;
+    font-weight:700;
+}
+
+.puzzle-tile.blank{
+    background:#fff7df;
+    border:2px dashed #d9c08c;
+}
+
+.puzzle-tile.heart{
+    background:#f7c2a8;
+}
+
+/* GIFTS */
+
+.gift-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+    margin:20px 0;
+}
+
+.gift{
+    background:#fff0c1;
+    border:2px solid #e7c779;
+    border-radius:18px;
+    padding:20px 5px;
+    font-size:2.5rem;
+    animation:bounce 2s infinite;
+}
+
+/* QUIZ */
+
+.quiz-option{
+    display:block;
+    width:100%;
+    background:#fff1c9;
+    color:#705022;
+    border:2px solid #e7cc8b;
+    border-radius:14px;
+    padding:14px;
+    margin:10px 0;
+    font-size:1rem;
+    font-weight:600;
+}
+
+.quiz-option:hover{
+    background:#ffe3a0;
+}
+
+footer{
+    padding:30px 15px;
+    color:#94703c;
+}
+
+@media(max-width:500px){
+    .game-grid{
+        grid-template-columns:1fr;
+    }
+
+    .card{
+        padding:18px;
+    }
+
+    .memory-grid{
+        gap:7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BIRTHDAY HOME -->
+
+<section class="hero">
+
+<div class="tag">✨ A little surprise for you ✨</div>
+
+<h1>Happie 19th Birthdayy</h1>
+<h1>Siva 💛</h1>
+
+<p class="subtitle">
+To my forever favourite person,
+my safe place and my biggest happiness.
+</p>
+
+<div class="cake">
+    <div class="candle">
+        <div class="flame" id="flame"></div>
+    </div>
+    <div class="cake-top"></div>
+    <div class="cake-body"></div>
+</div>
+
+<p id="wishText">Make a wish before blowing the candle! 🕯️</p>
+
+<button class="btn" onclick="blowCandle()">
+🕯️ Blow the Candle
+</button>
+
+<button class="btn" onclick="goTo('journey')">
+Explore Your Surprise ↓
+</button>
+
+</section>
+
+<!-- LOVE JOURNEY -->
+
+<section id="journey">
+
+<h2>Our Love Journey 💕</h2>
+
+<div class="card">
+
+<p>Since February 28, 2025</p>
+
+<div class="timer" id="loveTimer"></div>
+
+</div>
+
+</section>
+
+<!-- BIRTHDAY LETTER -->
+
+<section>
+
+<h2>A Letter For You 💌</h2>
+
+<div class="card letter">
+
+<p><b>My dearest Siva,</b></p>
+
+<p>
+Happiest birthday to my forever favourite human.
+You make even the smallest moments feel special,
+and I'm so grateful to have you in my life.
+</p>
+
+<p>
+Celebrating your 19th birthday with you feels
+so special. I hope this year brings you endless
+happiness, success and everything your heart wishes for.
+</p>
+
+<p>
+No matter how far apart we are, you will always
+be my favourite person and my safest place.
+</p>
+
+<p>
+Here's to more memories, more laughter,
+more late-night conversations and more birthdays together.
+</p>
+
+<p>
+I love you endlessly. 💛
+</p>
+
+<p><b>Forever yours ♡</b></p>
+
+</div>
+
+</section>
+
+<!-- GAME MENU -->
+
+<section id="games">
+
+<h2>Play With Me 🎮</h2>
+
+<p>Four little games made especially for you!</p>
+
+<div class="game-grid" id="gameMenu">
+
+<div class="game-card">
+    <span class="game-icon">🧩</span>
+    <h3>Heart Puzzle</h3>
+    <p>Put the pieces of my heart together.</p>
+    <button class="btn" onclick="openGame('puzzleGame')">
+    Play Game
+    </button>
+</div>
+
+<div class="game-card">
+    <span class="game-icon">💌</span>
+    <h3>Memory Match</h3>
+    <p>Find all the matching cute pairs.</p>
+    <button class="btn" onclick="openGame('memoryGame')">
+    Play Game
+    </button>
+</div>
+
+<div class="game-card">
+    <span class="game-icon">🎁</span>
+    <h3>Mystery Gifts</h3>
+    <p>Open gifts to discover secret messages.</p>
+    <button class="btn" onclick="openGame('giftGame')">
+    Open Gifts
+    </button>
+</div>
+
+<div class="game-card">
+    <span class="game-icon">🥺</span>
+    <h3>Love Quiz</h3>
+    <p>How well do you know us?</p>
+    <button class="btn" onclick="openGame('quizGame')">
+    Start Quiz
+    </button>
+</div>
+
+</div>
+
+<!-- GAME 1 -->
+
+<div class="card game-panel" id="puzzleGame">
+
+<h2>🧩 Heart Puzzle</h2>
+
+<p>Arrange the numbered tiles from 1 to 8.
+Tap a tile next to the empty space to move it.</p>
+
+<div class="puzzle-grid" id="puzzleBoard"></div>
+
+<p id="puzzleMoves">Moves: 0</p>
+
+<div class="reward" id="puzzleReward">
+💖 You completed my heart!
+My heart will always belong to you.
+</div>
+
+<button class="btn" onclick="startPuzzle()">Restart</button>
+<button class="btn" onclick="backToGames()">← Games</button>
+
+</div>
+
+<!-- GAME 2 -->
+
+<div class="card game-panel" id="memoryGame">
+
+<h2>💌 Memory Match</h2>
+
+<p>Flip two cards at a time and find all six pairs.</p>
+
+<div class="memory-grid" id="memoryBoard"></div>
+
+<p id="memoryScore">Pairs: 0 / 6</p>
+
+<div class="reward" id="memoryReward">
+🥹 You found every pair!
+Just like how we found each other.
+</div>
+
+<button class="btn" onclick="startMemory()">Restart</button>
+<button class="btn" onclick="backToGames()">← Games</button>
+
+</div>
+
+<!-- GAME 3 -->
+
+<div class="card game-panel" id="giftGame">
+
+<h2>🎁 Mystery Gifts</h2>
+
+<p>Tap each gift to reveal a hidden message.</p>
+
+<div class="gift-grid" id="giftBoard"></div>
+
+<div class="reward" id="giftMessage"></div>
+
+<p id="giftCount">Opened: 0 / 6</p>
+
+<div class="reward" id="giftReward">
+✨ All gifts opened!
+Your biggest gift is my endless love.
+</div>
+
+<button class="btn" onclick="startGifts()">Reset Gifts</button>
+<button class="btn" onclick="backToGames()">← Games</button>
+
+</div>
+
+<!-- GAME 4 -->
+
+<div class="card game-panel" id="quizGame">
+
+<h2>🥺 Love Quiz</h2>
+
+<p id="quizProgress"></p>
+
+<h3 id="quizQuestion"></h3>
+
+<div id="quizOptions"></div>
+
+<p id="quizFeedback"></p>
+
+<button class="btn hidden" id="nextQuestion"
+onclick="nextQuiz()">Next Question →</button>
+
+<div class="reward" id="quizReward"></div>
+
+<button class="btn" onclick="startQuiz()">Restart Quiz</button>
+<button class="btn" onclick="backToGames()">← Games</button>
+
+</div>
+
+</section>
+
+<!-- FINAL SURPRISE -->
+
+<section>
+
+<h2>One Last Surprise 💛</h2>
+
+<div class="card">
+
+<p>There is something I want you to know...</p>
+
+<button class="btn" onclick="finalSurprise()">
+🔐 Open Secret Message
+</button>
+
+<div class="reward" id="finalMessage">
+<h3>I love you, Siva! 💛</h3>
+<p>
+In every lifetime, in every universe,
+I would choose you again.
+Happiest birthday to my forever favourite.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+Made with endless love ♡
+</footer>
+
+<script>
+
+/* GENERAL FUNCTIONS */
+
+function goTo(id){
+    document.getElementById(id).scrollIntoView({
+        behavior:"smooth"
+    });
+}
+
+function shuffle(arr){
+    for(let i=arr.length-1;i>0;i--){
+        let j=Math.floor(Math.random()*(i+1));
+        [arr[i],arr[j]]=[arr[j],arr[i]];
+    }
+    return arr;
+}
+
+function confetti(){
+    const symbols=["💛","✨","🌼","💕","🎉","⭐"];
+
+    for(let i=0;i<35;i++){
+        const el=document.createElement("span");
+        el.className="floating";
+        el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+        el.style.left=Math.random()*100+"vw";
+        el.style.top=(65+Math.random()*35)+"vh";
+        el.style.fontSize=(16+Math.random()*22)+"px";
+        document.body.appendChild(el);
+        setTimeout(()=>el.remove(),6000);
+    }
+}
+
+function blowCandle(){
+    document.getElementById("flame").classList.add("hidden");
+    document.getElementById("wishText").textContent=
+    "Wish made! Happiest birthday, my love! 💛";
+    confetti();
+}
+
+function finalSurprise(){
+    document.getElementById("finalMessage").style.display="block";
+    confetti();
+}
+
+/* LOVE TIMER */
+
+function updateTimer(){
+    const start=new Date("2025-02-28T00:00:00+05:30");
+    const diff=Math.max(0,Date.now()-start.getTime());
+
+    const days=Math.floor(diff/86400000);
+    const hours=Math.floor(diff/3600000)%24;
+    const minutes=Math.floor(diff/60000)%60;
+    const seconds=Math.floor(diff/1000)%60;
+
+    document.getElementById("loveTimer").innerHTML=`
+    <div class="time-box"><strong>${days}</strong><small>Days</small></div>
+    <div class="time-box"><strong>${hours}</strong><small>Hours</small></div>
+    <div class="time-box"><strong>${minutes}</strong><small>Minutes</small></div>
+    <div class="time-box"><strong>${seconds}</strong><small>Seconds</small></div>`;
+}
+
+updateTimer();
+setInterval(updateTimer,1000);
+
+/* GAME NAVIGATION */
+
+function openGame(id){
+    document.getElementById("gameMenu").classList.add("hidden");
+
+    document.querySelectorAll(".game-panel").forEach(el=>{
+        el.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+
+    if(id==="puzzleGame") startPuzzle();
+    if(id==="memoryGame") startMemory();
+    if(id==="giftGame") startGifts();
+    if(id==="quizGame") startQuiz();
+
+    goTo(id);
+}
+
+function backToGames(){
+    document.querySelectorAll(".game-panel").forEach(el=>{
+        el.classList.remove("active");
+    });
+
+    document.getElementById("gameMenu").classList.remove("hidden");
+    goTo("games");
+}
+
+/* HEART PUZZLE */
+
+let puzzle=[];
+let moves=0;
+
+function neighbours(a,b){
+    return Math.abs(Math.floor(a/3)-Math.floor(b/3))+
+           Math.abs(a%3-b%3)===1;
+}
+
+function startPuzzle(){
+    puzzle=[1,2,3,4,5,6,7,8,0];
+    let previous=-1;
+
+    // Shuffle using legal moves so the puzzle is solvable.
+    for(let i=0;i<80;i++){
+        const blank=puzzle.indexOf(0);
+        const possible=[];
+
+        for(let j=0;j<9;j++){
+            if(neighbours(j,blank)&&j!==previous){
+                possible.push(j);
+            }
+        }
+
+        const chosen=possible[Math.floor(Math.random()*possible.length)];
+        [puzzle[blank],puzzle[chosen]]=[puzzle[chosen],puzzle[blank]];
+        previous=blank;
+    }
+
+    if(puzzle.join("")==="123456780"){
+        [puzzle[7],puzzle[8]]=[puzzle[8],puzzle[7]];
+    }
+
+    moves=0;
+    document.getElementById("puzzleReward").style.display="none";
+    drawPuzzle();
+}
+
+function drawPuzzle(){
+    const board=document.getElementById("puzzleBoard");
+    board.innerHTML="";
+
+    puzzle.forEach((value,index)=>{
+        const tile=document.createElement("button");
+        tile.className="puzzle-tile";
+
+        if(value===0){
+            tile.classList.add("blank");
+            tile.disabled=true;
+        }else{
+            tile.textContent=value===5?"💛":value;
+            if(value===5) tile.classList.add("heart");
+        }
+
+        tile.onclick=()=>movePuzzle(index);
+        board.appendChild(tile);
+    });
+
+    document.getElementById("puzzleMoves").textContent="Moves: "+moves;
+}
+
+function movePuzzle(index){
+    const blank=puzzle.indexOf(0);
+
+    if(!neighbours(index,blank)) return;
+
+    [puzzle[index],puzzle[blank]]=[puzzle[blank],puzzle[index]];
+    moves++;
+    drawPuzzle();
+
+    if(puzzle.join("")==="123456780"){
+        document.getElementById("puzzleReward").style.display="block";
+        confetti();
+    }
+}
+
+/* MEMORY MATCH */
+
+let firstCard=null;
+let secondCard=null;
+let memoryLock=false;
+let matchedPairs=0;
+let memoryVersion=0;
+
+function startMemory(){
+    memoryVersion++;
+    firstCard=null;
+    secondCard=null;
+    memoryLock=false;
+    matchedPairs=0;
+
+    document.getElementById("memoryReward").style.display="none";
+    document.getElementById("memoryScore").textContent="Pairs: 0 / 6";
+
+    const icons=["💛","🌼","🧸","🌙","💌","🍰"];
+    const cards=shuffle([...icons,...icons]);
+
+    const board=document.getElementById("memoryBoard");
+    board.innerHTML="";
+
+    cards.forEach(symbol=>{
+        const tile=document.createElement("button");
+        tile.className="memory-tile";
+        tile.textContent="?";
+        tile.dataset.symbol=symbol;
+        tile.onclick=()=>flipCard(tile);
+        board.appendChild(tile);
+    });
+}
+
+function flipCard(tile){
+    if(memoryLock||
+       tile.classList.contains("open")||
+       tile.classList.contains("matched")) return;
+
+    tile.textContent=tile.dataset.symbol;
+    tile.classList.add("open");
+
+    if(!firstCard){
+        firstCard=tile;
+        return;
+    }
+
+    secondCard=tile;
+    memoryLock=true;
+
+    const a=firstCard;
+    const b=secondCard;
+    const version=memoryVersion;
+
+    if(a.dataset.symbol===b.dataset.symbol){
+        a.classList.add("matched");
+        b.classList.add("matched");
+        a.disabled=true;
+        b.disabled=true;
+
+        matchedPairs++;
+        document.getElementById("memoryScore").textContent=
+        "Pairs: "+matchedPairs+" / 6";
+
+        firstCard=null;
+        secondCard=null;
+        memoryLock=false;
+
+        if(matchedPairs===6){
+            document.getElementById("memoryReward").style.display="block";
+            confetti();
+        }
+    }else{
+        setTimeout(()=>{
+            if(version!==memoryVersion) return;
+
+            a.textContent="?";
+            b.textContent="?";
+            a.classList.remove("open");
+            b.classList.remove("open");
+
+            firstCard=null;
+            secondCard=null;
+            memoryLock=false;
+        },850);
+    }
+}
+
+/* MYSTERY GIFTS */
+
+const giftMessages=[
+    "💛 You are my forever favourite person.",
+    "🧸 If I could give you one thing, it would be all the happiness in the world.",
+    "🌙 You are my moon on the darkest nights.",
+    "💌 I am so lucky to have you in my life.",
+    "🌼 Your smile is my favourite thing.",
+    "💕 I would choose you in every lifetime."
+];
+
+let openedGifts=0;
+
+function startGifts(){
+    openedGifts=0;
+
+    const board=document.getElementById("giftBoard");
+    board.innerHTML="";
+
+    document.getElementById("giftCount").textContent="Opened: 0 / 6";
+    document.getElementById("giftMessage").style.display="none";
+    document.getElementById("giftReward").style.display="none";
+
+    const messages=shuffle([...giftMessages]);
+
+    messages.forEach(message=>{
+        const gift=document.createElement("button");
+        gift.className="gift";
+        gift.textContent="🎁";
+
+        gift.onclick=()=>{
+            if(gift.disabled) return;
+
+            gift.disabled=true;
+            gift.textContent="💌";
+            gift.style.animation="none";
+
+            openedGifts++;
+
+            const box=document.getElementById("giftMessage");
+            box.textContent=message;
+            box.style.display="block";
+
+            document.getElementById("giftCount").textContent=
+            "Opened: "+openedGifts+" / 6";
+
+            if(openedGifts===6){
+                document.getElementById("giftReward").style.display="block";
+                confetti();
+            }
+        };
+
+        board.appendChild(gift);
+    });
+}
+
+/* LOVE QUIZ */
+
+/* You can change these questions and answers.
+   answer: 0 means first option.
+   answer: 1 means second option.
+   answer: 2 means third option.
+*/
+
+const questions=[
+    {
+        q:"When did our love journey begin?",
+        options:["February 28, 2025","April 18, 2024","December 24, 2025"],
+        answer:0
+    },
+    {
+        q:"When did we first start talking?",
+        options:["February 14, 2025","April 18, 2024","June 10, 2024"],
+        answer:1
+    },
+    {
+        q:"What birthday are we celebrating now?",
+        options:["18th","20th","19th"],
+        answer:2
+    },
+    {
+        q:"Who is my forever favourite person?",
+        options:["You, obviously!","Nobody","My phone"],
+        answer:0
+    },
+    {
+        q:"What is my favourite kind of surprise?",
+        options:["A boring lecture","A cute romantic surprise","A homework assignment"],
+        answer:1
+    },
+    {
+        q:"Who would I choose in every lifetime?",
+        options:["A celebrity","Nobody","You!"],
+        answer:2
+    }
+];
+
+let quizIndex=0;
+let quizScore=0;
+let answered=false;
+
+function startQuiz(){
+    quizIndex=0;
+    quizScore=0;
+    answered=false;
+
+    document.getElementById("quizReward").style.display="none";
+    showQuestion();
+}
+
+function showQuestion(){
+    answered=false;
+
+    const question=questions[quizIndex];
+
+    document.getElementById("quizProgress").textContent=
+    "Question "+(quizIndex+1)+" / "+questions.length;
+
+    document.getElementById("quizQuestion").textContent=question.q;
+    document.getElementById("quizFeedback").textContent="";
+    document.getElementById("nextQuestion").classList.add("hidden");
+
+    const options=document.getElementById("quizOptions");
+    options.innerHTML="";
+
+    question.options.forEach((option,index)=>{
+        const button=document.createElement("button");
+        button.className="quiz-option";
+        button.textContent=option;
+        button.onclick=()=>checkAnswer(index);
+        options.appendChild(button);
+    });
+}
+
+function checkAnswer(index){
+    if(answered) return;
+    answered=true;
+
+    const correct=questions[quizIndex].answer;
+    const buttons=document.querySelectorAll(".quiz-option");
+
+    buttons.forEach((button,i)=>{
+        button.disabled=true;
+
+        if(i===correct){
+            button.style.background="#dce9b5";
+        }else if(i===index){
+            button.style.background="#f8d2c8";
+        }
+    });
+
+    if(index===correct){
+        quizScore++;
+        document.getElementById("quizFeedback").textContent=
+        "Correct! You know me so well! 💛";
+    }else{
+        document.getElementById("quizFeedback").textContent=
+        "Oops! It's okay, I still love you. 🥺";
+    }
+
+    document.getElementById("nextQuestion").classList.remove("hidden");
+}
+
+function nextQuiz(){
+    if(!answered) return;
+
+    quizIndex++;
+
+    if(quizIndex<questions.length){
+        showQuestion();
+    }else{
+        document.getElementById("quizQuestion").textContent=
+        "Quiz Completed! 🎉";
+
+        document.getElementById("quizProgress").textContent="";
+        document.getElementById("quizOptions").innerHTML="";
+        document.getElementById("quizFeedback").textContent="";
+        document.getElementById("nextQuestion").classList.add("hidden");
+
+        const reward=document.getElementById("quizReward");
+        reward.style.display="block";
+        reward.textContent=
+        "Your score: "+quizScore+" / "+questions.length+
+        " 💛 No matter your score, you're still my favourite person!";
+
+        confetti();
+    }
+}
+
+</script>
+
+</body>
+</html>
