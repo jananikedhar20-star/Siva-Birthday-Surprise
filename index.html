@@ -3,457 +3,178 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happie Birthday Siva 💛</title>
+<title>Happie 19th Birthday Siva 💛</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;500;600;700&family=Dancing+Script:wght@400;600;700&display=swap');
-
 *{
     box-sizing:border-box;
-    margin:0;
-    padding:0;
+    -webkit-tap-highlight-color:transparent;
+}
+
+:root{
+    --cream:#fff9e8;
+    --yellow:#ffe6a0;
+    --gold:#b78029;
+    --brown:#694521;
+    --pink:#f6c9bd;
+    --paper:#fffdf4;
 }
 
 body{
-    font-family:'Quicksand',sans-serif;
-    background:#fff9e8;
-    color:#74552e;
-    text-align:center;
-    overflow-x:hidden;
+    margin:0;
+    background:
+    radial-gradient(circle at 10% 10%,#ffe8a3,transparent 35%),
+    radial-gradient(circle at 90% 70%,#ffe4c4,transparent 35%),
+    #fff9e8;
+    color:var(--brown);
+    font-family:'Cormorant Garamond',Georgia,serif;
+    min-height:100vh;
+}
+
+button,input{
+    font:inherit;
 }
 
 button{
-    font-family:inherit;
     cursor:pointer;
     border:none;
-    transition:0.2s;
+    background:var(--yellow);
+    color:var(--brown);
+    padding:12px 20px;
+    border-radius:30px;
+    font-weight:bold;
+    font-size:17px;
+    transition:transform .2s,background .2s;
 }
 
-button:active{
-    transform:scale(.95);
+button:hover{
+    background:#ffd776;
+    transform:translateY(-2px);
 }
 
-h1,h2,h3{
-    font-family:'Fredoka',sans-serif;
+button:disabled{
+    opacity:.55;
+    cursor:default;
+    transform:none;
+}
+
+h1,h2,h3,p{
+    margin-top:0;
+}
+
+h1,.script{
+    font-family:'Great Vibes',cursive;
+    font-weight:400;
 }
 
 h1{
-    font-size:clamp(2.4rem,7vw,5rem);
-    color:#b77a27;
+    font-size:clamp(48px,10vw,90px);
+    line-height:1.2;
+    color:#98651f;
 }
 
 h2{
-    font-size:clamp(1.8rem,5vw,2.7rem);
-    margin-bottom:15px;
-    color:#a56b24;
+    font-size:34px;
+    color:#96611f;
 }
 
 p{
-    line-height:1.8;
+    font-size:20px;
+    line-height:1.6;
 }
 
-section{
-    padding:55px 18px;
+.page{
+    display:none;
     max-width:1000px;
     margin:auto;
-}
-
-/* HOME */
-
-.hero{
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    background:
-    radial-gradient(circle at 15% 20%,#fff0b8,transparent 35%),
-    radial-gradient(circle at 85% 80%,#ffe5a0,transparent 35%),
-    #fff9e8;
-}
-
-.tag{
-    background:#fff;
-    border:1px solid #efd9a4;
-    padding:9px 20px;
-    border-radius:30px;
-    font-weight:700;
-    margin-bottom:18px;
-}
-
-.subtitle{
-    font-size:1.15rem;
-    margin:15px 0;
-}
-
-.btn{
-    background:#f4c85e;
-    color:#654719;
-    padding:13px 24px;
-    border-radius:30px;
-    font-size:1rem;
-    font-weight:700;
-    margin:8px;
-    box-shadow:0 5px 0 #d6a840;
-}
-
-.btn:hover{
-    background:#ffda79;
-}
-
-.card{
-    background:#fffdf5;
-    border:2px solid #f1dfb1;
-    border-radius:25px;
-    padding:25px;
-    box-shadow:0 8px 20px #b58b3a15;
-}
-
-/* VINTAGE LETTER */
-
-.letter{
-    position:relative;
-    max-width:700px;
-    margin:30px auto;
-    text-align:left;
-    background:
-    radial-gradient(ellipse at top left,#e9ce93,transparent 45%),
-    radial-gradient(ellipse at bottom right,#e6c58a,transparent 45%),
-    #f9edcf;
-    border:1px solid #c9a46b;
-    border-radius:5px 18px 8px 15px;
-    padding:35px;
-    box-shadow:0 12px 25px #8b632b30;
-    transform:rotate(-1deg);
-    color:#694721;
-}
-
-.letter::before{
-    content:"";
-    position:absolute;
-    inset:10px;
-    border:1px solid #c8a873;
-    border-radius:5px;
-    pointer-events:none;
-}
-
-.letter::after{
-    content:"💌";
-    position:absolute;
-    top:-23px;
-    right:20px;
-    font-size:2.5rem;
-    transform:rotate(15deg);
-}
-
-.letter p{
-    font-family:'Dancing Script',cursive;
-    font-size:clamp(1.4rem,4vw,1.9rem);
-    line-height:1.6;
-    margin:15px 0;
-}
-
-.letter-title{
-    text-align:center;
-    font-family:'Dancing Script',cursive;
-    font-size:2rem;
-    border-bottom:1px solid #c8a873;
-    padding-bottom:10px;
-}
-
-.signature{
-    text-align:right;
-    font-weight:700;
-}
-
-/* LOVE TIMER */
-
-.timer{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:10px;
-    margin-top:20px;
-}
-
-.time-box{
-    background:#fff1c7;
-    border-radius:15px;
-    min-width:65px;
-    padding:12px;
-}
-
-.time-box strong{
-    display:block;
-    font-size:1.7rem;
-}
-
-.time-box small{
-    font-size:.75rem;
-}
-
-/* CAKE */
-
-.cake{
-    position:relative;
-    width:230px;
-    margin:65px auto 25px;
-}
-
-.cake-top{
-    height:35px;
-    background:#fff4d6;
-    border-radius:50% 50% 15% 15%;
-    border:2px solid #dcae69;
+    padding:25px 16px 80px;
     position:relative;
     z-index:2;
 }
 
-.cake-body{
-    height:100px;
-    background:repeating-linear-gradient(
-        to bottom,
-        #efc47b 0px,
-        #efc47b 30px,
-        #fff0cb 30px,
-        #fff0cb 40px
-    );
-    border:2px solid #dcae69;
-    border-radius:0 0 20px 20px;
-    margin-top:-6px;
-}
-
-.candle{
-    position:absolute;
-    width:13px;
-    height:40px;
-    background:repeating-linear-gradient(
-        45deg,#e9a6a1 0px,#e9a6a1 6px,#fff 6px,#fff 12px
-    );
-    left:calc(50% - 6px);
-    bottom:calc(100% - 12px);
-    border-radius:4px;
-    z-index:3;
-}
-
-.flame{
-    position:absolute;
-    width:17px;
-    height:25px;
-    background:#ffad30;
-    border-radius:50%;
-    bottom:100%;
-    left:-2px;
-    box-shadow:0 0 20px #ffce54;
-    animation:flicker .6s infinite;
-}
-
-@keyframes flicker{
-    50%{transform:scale(.8) rotate(8deg);}
-}
-
-@keyframes bounce{
-    50%{transform:translateY(-8px);}
-}
-
-@keyframes floatUp{
-    from{transform:translateY(0);opacity:1;}
-    to{transform:translateY(-110vh);opacity:0;}
-}
-
-.floating{
-    position:fixed;
-    pointer-events:none;
-    z-index:100;
-    animation:floatUp 6s linear forwards;
-}
-
-.hidden{
-    display:none!important;
-}
-
-/* GAMES */
-
-.game-grid{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:18px;
-    margin-top:25px;
-}
-
-.game-card{
-    background:#fffdf4;
-    border:2px solid #ecd69e;
-    border-radius:25px;
-    padding:25px 12px;
-    box-shadow:0 6px 15px #bd95311a;
-}
-
-.game-icon{
-    font-size:3.5rem;
+.page.active{
     display:block;
-    margin-bottom:10px;
+    animation:appear .5s ease;
 }
 
-.game-card p{
-    font-size:.95rem;
+@keyframes appear{
+    from{opacity:0;transform:translateY(12px)}
+    to{opacity:1;transform:translateY(0)}
 }
 
-.game-panel{
-    display:none;
-    margin:20px auto;
-    max-width:600px;
+.center{text-align:center}
+
+.card{
+    background:rgba(255,253,244,.96);
+    border:1px solid #e9cf8d;
+    border-radius:22px;
+    padding:22px;
+    margin:16px 0;
+    box-shadow:0 7px 22px #b58b3820;
 }
 
-.game-panel.active{
-    display:block;
+.hero{
+    text-align:center;
+    padding:30px 10px;
 }
 
-.reward{
-    background:#fff0bc;
-    border-radius:16px;
-    padding:18px;
-    margin-top:18px;
-    font-weight:700;
-    display:none;
-}
-
-/* MEMORY GAME */
-
-.memory-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:10px;
-    margin:20px 0;
-}
-
-.memory-tile{
-    aspect-ratio:1;
-    border-radius:14px;
-    background:#f5d581;
-    font-size:clamp(1.5rem,6vw,2.5rem);
-    color:#795523;
-    border:2px solid #e5bd60;
-}
-
-.memory-tile.open{
-    background:#fff7df;
-}
-
-.memory-tile.matched{
-    background:#dce9b5;
-    border-color:#a6c47a;
-}
-
-/* SLIDING PUZZLE */
-
-.puzzle-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:7px;
-    max-width:310px;
-    margin:20px auto;
-}
-
-.puzzle-tile{
-    aspect-ratio:1;
-    border-radius:12px;
-    font-size:2rem;
-    background:#f5c76b;
-    color:#76521c;
-    border:2px solid #d6a44a;
-    font-weight:700;
-}
-
-.puzzle-tile.blank{
-    background:#fff7df;
-    border:2px dashed #d9c08c;
-}
-
-.puzzle-tile.heart{
-    background:#f7c2a8;
-}
-
-/* GIFTS */
-
-.gift-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:12px;
-    margin:20px 0;
-}
-
-.gift{
-    background:#fff0c1;
-    border:2px solid #e7c779;
-    border-radius:18px;
-    padding:20px 5px;
-    font-size:2.5rem;
-    animation:bounce 2s infinite;
-}
-
-/* QUIZ */
-
-.quiz-option{
-    display:block;
-    width:100%;
-    background:#fff1c9;
-    color:#705022;
-    border:2px solid #e7cc8b;
-    border-radius:14px;
-    padding:14px;
-    margin:10px 0;
-    font-size:1rem;
-    font-weight:600;
-}
-
-.quiz-option:hover{
-    background:#ffe3a0;
-}
-
-/* WORD SEARCH GAME */
-
-.word-grid{
-    display:grid;
-    grid-template-columns:repeat(12,minmax(0,1fr));
-    gap:3px;
-    max-width:480px;
-    margin:20px auto;
-    padding:8px;
-    border:2px solid #d9b66c;
-    border-radius:14px;
-    background:#f4e3b7;
-}
-
-.word-cell{
-    aspect-ratio:1;
-    min-width:0;
+.ribbon{
+    display:inline-block;
+    background:#f9df9e;
     border-radius:5px;
-    background:#fffaf0;
-    color:#765020;
-    border:1px solid #e5ce99;
-    font-weight:700;
-    font-size:clamp(.75rem,3.5vw,1.35rem);
-    padding:0;
+    padding:8px 22px;
+    letter-spacing:3px;
+    font-size:13px;
+    font-weight:bold;
+    transform:rotate(-2deg);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+    gap:14px;
+    margin:20px 0;
+}
+
+.tile{
     display:flex;
+    flex-direction:column;
     align-items:center;
     justify-content:center;
-    touch-action:manipulation;
+    gap:8px;
+    min-height:125px;
+    background:#fffdf4;
+    border:1px solid #e5c781;
+    border-radius:18px;
+    padding:16px 10px;
+    box-shadow:0 4px 12px #aa81201a;
+    text-align:center;
+    font-size:20px;
+    transition:transform .2s;
 }
 
-.word-cell.selected{
-    background:#f7a9b9;
-    color:#633244;
-    border-color:#dc8296;
+.tile:hover{
+    transform:translateY(-4px);
 }
 
-.word-cell.found{
-    background:#cfe6ad;
-    border-color:#9abf75;
-    color:#35552b;
+.tile .emoji{
+    font-size:35px;
 }
 
-.word-list{
+.tile small{
+    color:#967337;
+    font-size:14px;
+}
+
+.back{
+    background:transparent;
+    border:1px solid #c6a35f;
+    margin-bottom:20px;
+}
+
+.nav{
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
@@ -461,68 +182,482 @@ section{
     margin:15px 0;
 }
 
+.paper{
+    background:#fff8e3;
+    background-image:repeating-linear-gradient(
+    transparent 0px,transparent 31px,#e7d5a744 32px);
+    border:1px solid #dfc58c;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 8px 18px #9b783022;
+}
+
+.score{
+    background:#f9e5ae;
+    border:1px solid #d5b468;
+    border-radius:14px;
+    padding:12px;
+    font-size:18px;
+    margin:12px 0;
+    text-align:center;
+}
+
+.score strong{
+    color:#925819;
+}
+
+.feedback{
+    min-height:28px;
+    font-size:19px;
+    font-weight:bold;
+    text-align:center;
+    margin:12px 0;
+}
+
+input[type=text],input[type=password]{
+    width:100%;
+    max-width:380px;
+    padding:12px;
+    border:1px solid #caa35b;
+    background:#fffdf5;
+    color:var(--brown);
+    border-radius:12px;
+    font-size:18px;
+    margin:8px 0;
+}
+
+.hidden{display:none!important}
+
+.float{
+    position:fixed;
+    pointer-events:none;
+    z-index:1;
+    animation:floatUp 7s linear forwards;
+    opacity:.65;
+}
+
+@keyframes floatUp{
+    from{transform:translateY(0) rotate(0deg);opacity:0}
+    15%{opacity:.7}
+    to{transform:translateY(-110vh) rotate(30deg);opacity:0}
+}
+
+@keyframes bounce{
+    50%{transform:translateY(-7px)}
+}
+
+@keyframes flicker{
+    50%{transform:scale(.85) rotate(5deg)}
+}
+
+.cake{
+    position:relative;
+    width:190px;
+    margin:35px auto 15px;
+}
+
+.cake-base{
+    height:85px;
+    background:#e9ad62;
+    border-radius:10px 10px 22px 22px;
+    border:3px solid #b87a36;
+    position:relative;
+}
+
+.icing{
+    height:25px;
+    background:#fff4ce;
+    border-radius:10px 10px 35% 35%;
+    border-bottom:3px solid #e5c17c;
+}
+
+.candle{
+    width:17px;
+    height:44px;
+    background:repeating-linear-gradient(
+    45deg,#fff1bd 0 7px,#eaa19b 7px 14px);
+    margin:auto;
+    position:relative;
+    border-radius:4px 4px 0 0;
+}
+
+.flame{
+    position:absolute;
+    width:15px;
+    height:25px;
+    background:#ffb52b;
+    border-radius:50% 50% 45% 45%;
+    top:-28px;
+    left:1px;
+    box-shadow:0 0 20px #ffbd39;
+    animation:flicker .5s infinite;
+}
+
+.countdown{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:8px;
+}
+
+.timebox{
+    background:#f9e5ae;
+    border-radius:12px;
+    padding:12px 3px;
+    text-align:center;
+}
+
+.timebox b{
+    display:block;
+    font-size:27px;
+}
+
+.timebox small{font-size:13px}
+
+.envelope{
+    font-size:44px;
+    cursor:pointer;
+}
+
+.option{
+    display:block;
+    width:100%;
+    margin:9px 0;
+    border-radius:12px;
+    text-align:left;
+}
+
+.good{background:#cde7b8!important}
+.bad{background:#f3b9ad!important}
+
+.word-grid{
+    display:grid;
+    grid-template-columns:repeat(12,minmax(0,1fr));
+    gap:3px;
+    max-width:600px;
+    margin:15px auto;
+    touch-action:manipulation;
+}
+
+.letter{
+    padding:0;
+    aspect-ratio:1;
+    border-radius:5px;
+    font-family:Arial,sans-serif;
+    font-size:clamp(10px,3vw,20px);
+    background:#fff1cc;
+    border:1px solid #e0c17b;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    user-select:none;
+}
+
+.selected{background:#f4b85c!important}
+.found{background:#cde7b8!important}
+
+.word-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    justify-content:center;
+}
+
 .word-chip{
-    background:#fff0c4;
-    border:1px solid #d7b66c;
+    padding:6px 12px;
+    background:#f8e2ad;
     border-radius:20px;
-    padding:7px 13px;
-    font-weight:700;
-    font-size:.9rem;
 }
 
 .word-chip.done{
-    background:#dce9b5;
     text-decoration:line-through;
-    color:#47652c;
+    background:#cde7b8;
 }
 
-.word-status{
-    min-height:30px;
-    font-weight:700;
-    color:#a56b24;
+.board{
+    display:grid;
+    gap:7px;
+    max-width:360px;
+    margin:20px auto;
 }
 
-footer{
-    padding:30px 15px;
-    color:#94703c;
+.board button{
+    aspect-ratio:1;
+    padding:0;
+    border-radius:12px;
+    font-size:30px;
+    border:1px solid #d9b76b;
 }
 
-@media(max-width:500px){
-    .game-grid{
-        grid-template-columns:1fr;
-    }
+.memory{
+    grid-template-columns:repeat(4,1fr);
+}
 
-    .card{
-        padding:16px;
-    }
+.memory button{
+    background:#f4cf80;
+}
 
-    .letter{
-        padding:24px;
-        transform:none;
-    }
+.memory button.open{
+    background:#fff8e1;
+}
 
-    .memory-grid{
-        gap:7px;
-    }
+.memory button.matched{
+    background:#cde7b8;
+}
 
-    .word-grid{
-        gap:2px;
-        padding:4px;
-    }
+.slide{
+    grid-template-columns:repeat(3,1fr);
+}
 
-    .word-cell{
-        border-radius:3px;
-    }
+.slide button{
+    font-size:35px;
+    background:#f9df9f;
+}
 
-    section{
-        padding:40px 12px;
-    }
+.slide .empty{
+    background:transparent;
+    border:1px dashed #d5b66c;
+}
+
+.ttt{
+    grid-template-columns:repeat(3,1fr);
+}
+
+.ttt button{
+    font-size:36px;
+}
+
+.maze{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:2px;
+    max-width:350px;
+    margin:15px auto;
+}
+
+.maze-cell{
+    aspect-ratio:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fff3ce;
+    border-radius:4px;
+    font-size:21px;
+}
+
+.wall{background:#b9914f}
+
+.controls{
+    display:grid;
+    grid-template-columns:repeat(3,55px);
+    justify-content:center;
+    gap:5px;
+}
+
+.controls button{
+    border-radius:12px;
+    padding:10px;
+}
+
+.catch-area{
+    height:300px;
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(#fff5d2,#ffe4a3);
+    border:2px solid #d8b46b;
+    border-radius:18px;
+    max-width:500px;
+    margin:15px auto;
+}
+
+.falling-heart{
+    position:absolute;
+    padding:0;
+    font-size:32px;
+    background:transparent;
+    border-radius:50%;
+    width:48px;
+    height:48px;
+}
+
+.scratch-wrap{
+    position:relative;
+    max-width:420px;
+    height:180px;
+    margin:20px auto;
+    border-radius:18px;
+    overflow:hidden;
+    background:#fff0bf;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:0;
+}
+
+.scratch-wrap canvas{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    touch-action:none;
+    cursor:crosshair;
+}
+
+.scratch-message{
+    padding:20px;
+    font-size:24px;
+}
+
+.universe{
+    background:radial-gradient(circle,#3e365b,#17162c);
+    border-radius:20px;
+    padding:25px;
+    min-height:300px;
+    color:white;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    align-items:center;
+}
+
+.star{
+    background:transparent;
+    color:#ffe69b;
+    font-size:32px;
+    padding:8px;
+    animation:bounce 3s infinite;
+}
+
+.star:hover{background:#ffffff22}
+
+.coupon{
+    border:2px dashed #c49b4f;
+    padding:18px;
+    background:#fff2cd;
+    border-radius:12px;
+    margin:12px 0;
+    text-align:center;
+}
+
+.wheel{
+    width:220px;
+    height:220px;
+    margin:20px auto;
+    border:7px solid #c89d4d;
+    border-radius:50%;
+    background:conic-gradient(
+    #f5c4b6 0deg 60deg,
+    #ffe5a1 60deg 120deg,
+    #e8b778 120deg 180deg,
+    #f8d5c8 180deg 240deg,
+    #fff0bd 240deg 300deg,
+    #e6c991 300deg 360deg);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:60px;
+    transition:transform 3s cubic-bezier(.15,.7,.15,1);
+}
+
+.hidden-scene{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:8px;
+}
+
+.hidden-scene button{
+    font-size:27px;
+    padding:12px 4px;
+    border-radius:10px;
+    background:#fff1cc;
+}
+
+.final-paper{
+    min-height:440px;
+    background:
+    radial-gradient(ellipse at center,#fffdf4,#f8e5b5);
+    border:3px double #bd9347;
+    border-radius:12px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:35px 15px;
+    position:relative;
+    box-shadow:0 10px 35px #9d75342b;
+}
+
+.final-paper .name{
+    font-family:'Great Vibes',cursive;
+    font-size:clamp(52px,11vw,95px);
+    color:#98601d;
+    line-height:1.15;
+    text-shadow:1px 2px 0 #e9c978;
+    animation:writeIn 2s ease both;
+}
+
+@keyframes writeIn{
+    from{opacity:0;clip-path:inset(0 100% 0 0)}
+    to{opacity:1;clip-path:inset(0 0 0 0)}
+}
+
+.corner{
+    position:absolute;
+    font-size:36px;
+}
+
+.tl{top:8px;left:10px}
+.tr{top:8px;right:10px}
+.bl{bottom:8px;left:10px}
+.br{bottom:8px;right:10px}
+
+.confetti{
+    position:fixed;
+    z-index:20;
+    pointer-events:none;
+    top:-20px;
+    width:9px;
+    height:14px;
+    animation:confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall{
+    to{transform:translateY(110vh) rotate(720deg)}
+}
+
+.timeline{
+    border-left:3px solid #d2a557;
+    padding-left:20px;
+    margin:20px 8px;
+}
+
+.timeline p{
+    position:relative;
+}
+
+.timeline p:before{
+    content:"♥";
+    position:absolute;
+    left:-32px;
+    color:#b78029;
+}
+
+@media(max-width:480px){
+    .page{padding:15px 10px 55px}
+    .card{padding:15px}
+    .grid{grid-template-columns:repeat(2,1fr);gap:9px}
+    .tile{min-height:105px;font-size:17px}
+    h2{font-size:28px}
+    p{font-size:18px}
+    .word-grid{gap:2px}
+    .paper{padding:15px}
 }
 
 @media(prefers-reduced-motion:reduce){
-    *,*::before,*::after{
+    *,*:before,*:after{
         animation-duration:.01ms!important;
-        animation-iteration-count:1!important;
+        transition-duration:.01ms!important;
     }
 }
 </style>
@@ -530,1183 +665,1541 @@ footer{
 
 <body>
 
-<!-- BIRTHDAY HOME -->
+<!-- HOME PAGE -->
 
-<section class="hero">
+<section id="home" class="page active">
 
-<div class="tag">✨ A little surprise for you ✨</div>
+<div class="hero">
 
-<h1>Happie 19th Birthdayy</h1>
-<h1>Siva 💛</h1>
+<span class="ribbon">A LITTLE WORLD FOR YOU</span>
 
-<p class="subtitle">
-To my forever favourite person,
-my safe place and my biggest happiness.
+<h1>Happie 19th Birthday<br>Sivabalan 💛</h1>
+
+<p class="script" style="font-size:30px">
+My favourite person, forever.
 </p>
 
 <div class="cake">
-    <div class="candle">
-        <div class="flame" id="flame"></div>
-    </div>
-    <div class="cake-top"></div>
-    <div class="cake-body"></div>
+<div class="candle">
+<div class="flame" id="flame"></div>
+</div>
+<div class="cake-base">
+<div class="icing"></div>
+<div style="font-size:28px">🎂 19 💛</div>
+</div>
 </div>
 
-<p id="wishText">
-Make a wish before blowing the candle! 🕯️
-</p>
-
-<button class="btn" onclick="blowCandle()">
-🕯️ Blow the Candle
+<button id="wishBtn" onclick="blowCandle()">
+🕯️ Make a Wish & Blow
 </button>
 
-<button class="btn" onclick="goTo('journey')">
-Explore Your Surprise ↓
+<p id="wishMessage"></p>
+
+</div>
+
+<div class="card center">
+<h2>Our Love Journey ⏳</h2>
+<p>Together since 28 February 2025</p>
+
+<div class="countdown">
+<div class="timebox"><b id="days">0</b><small>Days</small></div>
+<div class="timebox"><b id="hours">0</b><small>Hours</small></div>
+<div class="timebox"><b id="minutes">0</b><small>Minutes</small></div>
+<div class="timebox"><b id="seconds">0</b><small>Seconds</small></div>
+</div>
+
+<p>And counting... ♡</p>
+</div>
+
+<div class="card center">
+<h2>🏆 Birthday Scoreboard</h2>
+<div class="score">
+Total score: <strong id="totalScore">0</strong>
+</div>
+<p id="completedGames">0 / 9 games completed</p>
+</div>
+
+<h2 class="center">Explore Your Surprise</h2>
+
+<div class="grid">
+
+<button class="tile" onclick="go('letter')">
+<span class="emoji">💌</span>Birthday Letter
 </button>
 
-</section>
+<button class="tile" onclick="go('openWhen')">
+<span class="emoji">💌</span>Open When
+</button>
 
-<!-- LOVE JOURNEY -->
+<button class="tile" onclick="go('reasons')">
+<span class="emoji">🌼</span>19 Reasons
+</button>
 
-<section id="journey">
+<button class="tile" onclick="go('coupons')">
+<span class="emoji">🎟️</span>Love Coupons
+</button>
 
-<h2>Our Love Journey 💕</h2>
+<button class="tile" onclick="go('scratch')">
+<span class="emoji">✨</span>Scratch Card
+</button>
 
-<div class="card">
+<button class="tile" onclick="go('vending')">
+<span class="emoji">🎁</span>Love Machine
+</button>
 
-<p>Since February 28, 2025</p>
+<button class="tile" onclick="go('universe')">
+<span class="emoji">🌙</span>Our Universe
+</button>
 
-<div class="timer" id="loveTimer"></div>
+<button class="tile" onclick="go('timeline')">
+<span class="emoji">📜</span>Our Story
+</button>
+
+<button class="tile" onclick="go('hug')">
+<span class="emoji">🧸</span>Virtual Hug
+</button>
+
+<button class="tile" onclick="go('bucket')">
+<span class="emoji">📝</span>Bucket List
+</button>
+
+<button class="tile" onclick="go('arcade')">
+<span class="emoji">🎮</span>Game Arcade
+</button>
+
+<button class="tile" onclick="go('secret')">
+<span class="emoji">🔐</span>Secret Surprise
+</button>
+
+<button class="tile" onclick="go('finalPage')">
+<span class="emoji">💛</span>Forever Page
+</button>
 
 </div>
 
-</section>
-
-<!-- VINTAGE BIRTHDAY LETTER -->
-
-<section>
-
-<h2>A Letter For You 💌</h2>
-
-<div class="letter">
-
-<div class="letter-title">
-A little letter from my heart ♡
-</div>
-
-<p><b>My dearest Siva,</b></p>
-
-<p>
-Happiest birthday to my forever favourite human.
-You make even the smallest moments feel special,
-and I'm so grateful to have you in my life.
+<div class="center">
+<p class="script" style="font-size:30px">
+Made with all my love, Janani ♡
 </p>
-
-<p>
-Celebrating your 19th birthday with you feels
-so special. I hope this year brings you endless
-happiness, success and everything your heart wishes for.
-</p>
-
-<p>
-No matter how far apart we are, you will always
-be my favourite person and my safest place.
-</p>
-
-<p>
-Here's to more memories, more laughter,
-more late-night conversations and more birthdays together.
-</p>
-
-<p>
-You are my love, my sweetie,
-my better half and my forever favourite.
-</p>
-
-<p>
-I love you endlessly. 💛
-</p>
-
-<p class="signature">
-Forever yours ♡
-</p>
-
 </div>
 
 </section>
 
-<!-- GAME MENU -->
+<!-- BIRTHDAY LETTER -->
 
-<section id="games">
+<section id="letter" class="page">
+<button class="back" onclick="go('home')">← Home</button>
 
-<h2>Play With Me 🎮</h2>
+<div class="paper">
+<h1 class="center">My Dearest Siva</h1>
 
-<p>Five little games made especially for you!</p>
-
-<div class="game-grid" id="gameMenu">
-
-<div class="game-card">
-    <span class="game-icon">🧩</span>
-    <h3>Heart Puzzle</h3>
-    <p>Put the pieces of my heart together.</p>
-    <button class="btn" onclick="openGame('puzzleGame')">
-    Play Game
-    </button>
-</div>
-
-<div class="game-card">
-    <span class="game-icon">💌</span>
-    <h3>Memory Match</h3>
-    <p>Find all the matching cute pairs.</p>
-    <button class="btn" onclick="openGame('memoryGame')">
-    Play Game
-    </button>
-</div>
-
-<div class="game-card">
-    <span class="game-icon">🎁</span>
-    <h3>Mystery Gifts</h3>
-    <p>Open gifts to discover secret messages.</p>
-    <button class="btn" onclick="openGame('giftGame')">
-    Open Gifts
-    </button>
-</div>
-
-<div class="game-card">
-    <span class="game-icon">🥺</span>
-    <h3>Love Quiz</h3>
-    <p>How well do you know us?</p>
-    <button class="btn" onclick="openGame('quizGame')">
-    Start Quiz
-    </button>
-</div>
-
-<div class="game-card">
-    <span class="game-icon">🔍</span>
-    <h3>Love Word Search</h3>
-    <p>Find five hidden romantic words.</p>
-    <button class="btn" onclick="openGame('wordGame')">
-    Find Words
-    </button>
-</div>
-
-</div>
-
-<!-- GAME 1: HEART PUZZLE -->
-
-<div class="card game-panel" id="puzzleGame">
-
-<h2>🧩 Heart Puzzle</h2>
+<p>Happie 19th birthday, my forever favourite person. 💛</p>
 
 <p>
-Arrange the numbered tiles from 1 to 8.
-The heart represents number 5.
-Tap a tile next to the empty space to move it.
-</p>
-
-<div class="puzzle-grid" id="puzzleBoard"></div>
-
-<p id="puzzleMoves">Moves: 0</p>
-
-<div class="reward" id="puzzleReward">
-💖 You completed my heart!
-My heart will always belong to you.
-</div>
-
-<button class="btn" onclick="startPuzzle()">Restart</button>
-<button class="btn" onclick="backToGames()">← Games</button>
-
-</div>
-
-<!-- GAME 2: MEMORY MATCH -->
-
-<div class="card game-panel" id="memoryGame">
-
-<h2>💌 Memory Match</h2>
-
-<p>Flip two cards at a time and find all six pairs.</p>
-
-<div class="memory-grid" id="memoryBoard"></div>
-
-<p id="memoryScore">Pairs: 0 / 6</p>
-
-<div class="reward" id="memoryReward">
-🥹 You found every pair!
-Just like how we found each other.
-</div>
-
-<button class="btn" onclick="startMemory()">Restart</button>
-<button class="btn" onclick="backToGames()">← Games</button>
-
-</div>
-
-<!-- GAME 3: MYSTERY GIFTS -->
-
-<div class="card game-panel" id="giftGame">
-
-<h2>🎁 Mystery Gifts</h2>
-
-<p>Tap each gift to reveal a hidden message.</p>
-
-<div class="gift-grid" id="giftBoard"></div>
-
-<div class="reward" id="giftMessage"></div>
-
-<p id="giftCount">Opened: 0 / 6</p>
-
-<div class="reward" id="giftReward">
-✨ All gifts opened!
-Your biggest gift is my endless love.
-</div>
-
-<button class="btn" onclick="startGifts()">Reset Gifts</button>
-<button class="btn" onclick="backToGames()">← Games</button>
-
-</div>
-
-<!-- GAME 4: LOVE QUIZ -->
-
-<div class="card game-panel" id="quizGame">
-
-<h2>🥺 Love Quiz</h2>
-
-<p id="quizProgress"></p>
-
-<h3 id="quizQuestion"></h3>
-
-<div id="quizOptions"></div>
-
-<p id="quizFeedback"></p>
-
-<button class="btn hidden" id="nextQuestion"
-onclick="nextQuiz()">Next Question →</button>
-
-<div class="reward" id="quizReward"></div>
-
-<button class="btn" onclick="startQuiz()">Restart Quiz</button>
-<button class="btn" onclick="backToGames()">← Games</button>
-
-</div>
-
-<!-- GAME 5: WORD SEARCH -->
-
-<div class="card game-panel" id="wordGame">
-
-<h2>🔍 Love Word Search</h2>
-
-<p>
-Find all five hidden words in the puzzle.
-Words can be horizontal, vertical or diagonal.
+Another birthday, another beautiful chapter of your life,
+and another chance for me to tell you how special you are
+to me.
 </p>
 
 <p>
-Tap the first letter and then the last letter
-of the word to select it.
+From the little conversations to the unforgettable moments,
+every memory with you holds a special place in my heart.
+You make ordinary days feel extraordinary.
 </p>
 
-<div class="word-list" id="wordList"></div>
-
-<div class="word-grid" id="wordBoard"></div>
-
-<p class="word-status" id="wordStatus">
-Select the first letter.
-</p>
-
-<p id="wordCount">Words found: 0 / 5</p>
-
-<div class="reward" id="wordReward">
-<h3>💛 You found all the words!</h3>
 <p>
-LOVE, SWEETIE, BETTER HALF, AMMU and WIFEY.
+I hope this year brings you happiness, success,
+peace and everything you have been wishing for.
+I will always be proud of you and the person you are becoming.
+</p>
+
+<p>
+No matter how many birthdays pass,
+you will always be my favourite person,
+my best friend and my better half.
+</p>
+
+<p class="script" style="font-size:34px;text-align:right">
+Forever yours,<br>Janani ♡
+</p>
+</div>
+</section>
+
+<!-- OPEN WHEN LETTERS -->
+
+<section id="openWhen" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<h2 class="center">💌 Open When Letters</h2>
+<p class="center">Little letters for every mood.</p>
+<div id="envelopes" class="grid"></div>
+<div id="openMessage" class="paper hidden"></div>
+</section>
+
+<!-- 19 REASONS -->
+
+<section id="reasons" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<h2 class="center">🌼 19 Reasons I Love You</h2>
+<div id="reasonList"></div>
+</section>
+
+<!-- COUPONS -->
+
+<section id="coupons" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<h2 class="center">🎟️ Love Coupon Book</h2>
+<p class="center">Tap a coupon to redeem it.</p>
+<div id="couponList"></div>
+</section>
+
+<!-- SCRATCH CARD -->
+
+<section id="scratch" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<h2 class="center">✨ Scratch & Reveal</h2>
+<p class="center">Scratch the golden card with your finger.</p>
+
+<div class="scratch-wrap">
+<div class="scratch-message">
+💛 You are my favourite human in this entire universe!
+</div>
+<canvas id="scratchCanvas" width="420" height="180"></canvas>
+</div>
+
+<div class="center">
+<button onclick="resetScratch()">Scratch Again</button>
+</div>
+</section>
+
+<!-- VENDING MACHINE -->
+
+<section id="vending" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<div class="card center">
+<h2>🎁 Love Vending Machine</h2>
+<div style="font-size:90px">🧸</div>
+<p id="vendingMessage">Press the button for a surprise.</p>
+<button onclick="vendingGift()">Dispense Love 💛</button>
+</div>
+</section>
+
+<!-- UNIVERSE -->
+
+<section id="universe" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<h2 class="center">🌙 Our Little Universe</h2>
+<p class="center">Tap each star to discover a message.</p>
+<div id="stars" class="universe"></div>
+<div id="starMessage" class="card center">
+Choose a star ✨
+</div>
+</section>
+
+<!-- TIMELINE -->
+
+<section id="timeline" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<h2 class="center">📜 Our Story</h2>
+<div class="paper timeline">
+<p><b>18 April 2024</b><br>The day we started talking.</p>
+<p><b>28 February 2025</b><br>Our love journey began.</p>
+<p><b>Your 19th Birthday</b><br>Another beautiful birthday together.</p>
+<p><b>Forever</b><br>Our story is still being written. ♡</p>
+</div>
+</section>
+
+<!-- VIRTUAL HUG -->
+
+<section id="hug" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<div class="card center">
+<h2>🧸 A Virtual Hug</h2>
+<div id="hugBear" style="font-size:90px">🧸</div>
+<p id="hugText">Whenever you miss me, press this button.</p>
+<button onclick="sendHug()">Hug Me ♡</button>
+</div>
+</section>
+
+<!-- BUCKET LIST -->
+
+<section id="bucket" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<h2 class="center">📝 Our Bucket List</h2>
+<div class="card" id="bucketList"></div>
+</section>
+
+<!-- GAME ARCADE -->
+
+<section id="arcade" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+<h2 class="center">🎮 Birthday Game Arcade</h2>
+
+<div class="score">
+Total Score: <strong id="arcadeScore">0</strong>
+</div>
+
+<div id="gameMenu" class="grid"></div>
+
+<div class="center">
+<button onclick="showScores()">🏆 View Scoreboard</button>
+</div>
+
+<div id="scoreboard" class="card hidden"></div>
+</section>
+
+<!-- GAME AREA -->
+
+<section id="gamePage" class="page">
+<button class="back" onclick="endGame();go('arcade')">
+← Game Arcade
+</button>
+
+<h2 id="gameTitle" class="center"></h2>
+
+<div class="score" id="gameScore"></div>
+
+<div id="gameContent" class="card"></div>
+
+<div class="feedback" id="gameFeedback" aria-live="polite"></div>
+
+<div class="center">
+<button onclick="restartGame()">↻ Restart Game</button>
+</div>
+</section>
+
+<!-- SECRET PAGE -->
+
+<section id="secret" class="page">
+<button class="back" onclick="go('home')">← Home</button>
+
+<div class="card center">
+<h2>🔐 Secret Password</h2>
+<p>Only you can unlock this special page.</p>
+<p><b>Hint:</b> The nickname I call you.</p>
+
+<input type="password" id="passwordInput"
+placeholder="Enter our secret password">
+
 <br>
-Every word reminds me of you.
-<br>
-You are my forever person, my better half,
-and my favourite human in this universe. ♡
-</p>
+
+<button onclick="unlockSecret()">Unlock ♡</button>
+
+<p id="passwordFeedback"></p>
 </div>
-
-<button class="btn" onclick="startWordSearch()">
-🔄 New Puzzle
-</button>
-
-<button class="btn" onclick="backToGames()">
-← Games
-</button>
-
-</div>
-
 </section>
 
-<!-- FINAL SURPRISE -->
+<!-- FINAL CALLIGRAPHY PAGE -->
 
-<section>
+<section id="finalPage" class="page">
+<button class="back" onclick="go('home')">← Home</button>
 
-<h2>One Last Surprise 💛</h2>
+<div class="final-paper">
 
-<div class="card">
+<span class="corner tl">🌼</span>
+<span class="corner tr">🌻</span>
+<span class="corner bl">🌷</span>
+<span class="corner br">💛</span>
 
-<p>There is something I want you to know...</p>
+<p style="letter-spacing:4px;font-size:13px">
+A LOVE STORY
+</p>
 
-<button class="btn" onclick="finalSurprise()">
-🔐 Open Secret Message
-</button>
+<div class="name">Sivabalan</div>
 
-<div class="reward" id="finalMessage">
+<div class="name" style="font-size:48px;animation-delay:.4s">
+loves
+</div>
 
-<h3>I love you, Siva! 💛</h3>
+<div class="name" style="animation-delay:.8s">
+Janani
+</div>
 
+<div style="font-size:35px;margin:15px">♡</div>
+
+<p class="script" style="font-size:30px">
+Forever & Always
+</p>
+
+</div>
+
+<div class="card center">
 <p>
-In every lifetime, in every universe,
+In this lifetime and every lifetime,
 I would choose you again.
-Happiest birthday to my forever favourite.
 </p>
 
+<button onclick="celebrate()">
+✨ Celebrate Us
+</button>
 </div>
-
-</div>
-
 </section>
-
-<footer>
-Made with endless love ♡
-</footer>
 
 <script>
 
-/* GENERAL FUNCTIONS */
+/* =========================
+   STORAGE AND NAVIGATION
+========================= */
 
-function goTo(id){
-    document.getElementById(id).scrollIntoView({
-        behavior:"smooth"
+const $ = id => document.getElementById(id);
+
+function readStore(key,fallback){
+    try{
+        const value=localStorage.getItem(key);
+        return value ? JSON.parse(value) : fallback;
+    }catch(e){
+        return fallback;
+    }
+}
+
+function saveStore(key,value){
+    try{
+        localStorage.setItem(key,JSON.stringify(value));
+    }catch(e){}
+}
+
+const games=[
+    {id:"word",name:"Word Search",icon:"🔎"},
+    {id:"quiz",name:"Love Quiz",icon:"💌"},
+    {id:"slide",name:"Heart Sliding Puzzle",icon:"🧩"},
+    {id:"memory",name:"Memory Match",icon:"🃏"},
+    {id:"maze",name:"Heart Maze",icon:"🌀"},
+    {id:"catch",name:"Catch the Hearts",icon:"💗"},
+    {id:"ttt",name:"Love Tic-Tac-Toe",icon:"❌"},
+    {id:"wheel",name:"Love Wheel",icon:"🎡"},
+    {id:"teddy",name:"Find the Teddy",icon:"🧸"}
+];
+
+let scores=readStore("sivaBirthdayScores",{});
+let currentGame=null;
+let gameToken=0;
+let gameTimers=[];
+
+function endGame(){
+    gameToken++;
+    gameTimers.forEach(t=>{
+        clearTimeout(t);
+        clearInterval(t);
     });
+    gameTimers=[];
+    currentGame=null;
 }
 
-function shuffle(arr){
-    for(let i=arr.length-1;i>0;i--){
-        let j=Math.floor(Math.random()*(i+1));
-        [arr[i],arr[j]]=[arr[j],arr[i]];
+function later(fn,ms){
+    const token=gameToken;
+    const t=setTimeout(()=>{
+        if(token===gameToken)fn();
+    },ms);
+    gameTimers.push(t);
+    return t;
+}
+
+function go(id){
+    if(currentGame && id!=="gamePage")endGame();
+
+    document.querySelectorAll(".page").forEach(p=>{
+        p.classList.remove("active");
+    });
+
+    $(id).classList.add("active");
+    window.scrollTo(0,0);
+
+    if(id==="home"||id==="arcade")updateScores();
+    if(id==="scratch")resetScratch();
+}
+
+function totalScore(){
+    return games.reduce((a,g)=>a+(scores[g.id]?.best||0),0);
+}
+
+function updateScores(){
+    $("totalScore").textContent=totalScore();
+    $("arcadeScore").textContent=totalScore();
+
+    const completed=games.filter(g=>scores[g.id]?.completed).length;
+    $("completedGames").textContent=completed+" / 9 games completed";
+
+    $("gameMenu").innerHTML=games.map(g=>`
+        <button class="tile" onclick="startGame('${g.id}')">
+        <span class="emoji">${g.icon}</span>
+        ${g.name}
+        <small>Best: ${scores[g.id]?.best||0}</small>
+        </button>
+    `).join("");
+}
+
+function setScore(value,completed=false){
+    if(!currentGame)return;
+
+    const old=scores[currentGame]||{best:0,completed:false};
+
+    scores[currentGame]={
+        best:Math.max(old.best,value),
+        completed:old.completed||completed
+    };
+
+    saveStore("sivaBirthdayScores",scores);
+
+    $("gameScore").textContent=
+        "Score: "+value+
+        " | Best: "+scores[currentGame].best;
+
+    updateScores();
+}
+
+function feedback(message){
+    $("gameFeedback").textContent=message;
+}
+
+function showScores(){
+    $("scoreboard").classList.toggle("hidden");
+    $("scoreboard").innerHTML=
+        "<h2>🏆 Game Scores</h2>"+
+        games.map(g=>`
+        <p>${g.icon} ${g.name}: <b>${scores[g.id]?.best||0}</b>
+        ${scores[g.id]?.completed?" ✓":""}</p>
+        `).join("")+
+        "<h3>Total: "+totalScore()+"</h3>";
+}
+
+function startGame(id){
+    endGame();
+    currentGame=id;
+    go("gamePage");
+
+    const game=games.find(g=>g.id===id);
+    $("gameTitle").textContent=game.icon+" "+game.name;
+    $("gameContent").innerHTML="";
+    feedback("");
+    setScore(0);
+
+    const starters={
+        word:wordGame,
+        quiz:quizGame,
+        slide:slideGame,
+        memory:memoryGame,
+        maze:mazeGame,
+        catch:catchGame,
+        ttt:tttGame,
+        wheel:wheelGame,
+        teddy:teddyGame
+    };
+
+    starters[id]();
+}
+
+function restartGame(){
+    if(currentGame)startGame(currentGame);
+}
+
+/* =========================
+   CELEBRATION
+========================= */
+
+function celebrate(){
+    const colors=["#f3b849","#f6c9bd","#ffe095","#d5a351","#fff4d0"];
+
+    for(let i=0;i<65;i++){
+        const c=document.createElement("div");
+        c.className="confetti";
+        c.style.left=Math.random()*100+"vw";
+        c.style.background=colors[i%colors.length];
+        c.style.animationDelay=Math.random()*.8+"s";
+        document.body.appendChild(c);
+        setTimeout(()=>c.remove(),4200);
     }
-    return arr;
 }
 
-function confetti(){
-    const symbols=["💛","✨","🌼","💕","🎉","⭐"];
+function floatHeart(){
+    if(document.hidden)return;
 
-    for(let i=0;i<35;i++){
-        const el=document.createElement("span");
-        el.className="floating";
-        el.textContent=symbols[
-            Math.floor(Math.random()*symbols.length)
-        ];
-        el.style.left=Math.random()*100+"vw";
-        el.style.top=(65+Math.random()*35)+"vh";
-        el.style.fontSize=(16+Math.random()*22)+"px";
-        document.body.appendChild(el);
-        setTimeout(()=>el.remove(),6000);
-    }
+    const el=document.createElement("div");
+    el.className="float";
+    el.textContent=["💛","🌼","✨","♡"][Math.floor(Math.random()*4)];
+    el.style.left=Math.random()*95+"vw";
+    el.style.bottom="-35px";
+    el.style.fontSize=16+Math.random()*16+"px";
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),7500);
 }
+
+setInterval(floatHeart,1600);
 
 function blowCandle(){
-    document.getElementById("flame")
-    .classList.add("hidden");
-
-    document.getElementById("wishText").textContent=
-    "Wish made! Happiest birthday, my love! 💛";
-
-    confetti();
+    $("flame").style.display="none";
+    $("wishMessage").textContent=
+        "✨ Your wish is on its way. Happie Birthday, my love!";
+    $("wishBtn").disabled=true;
+    celebrate();
 }
 
-function finalSurprise(){
-    document.getElementById("finalMessage")
-    .style.display="block";
+/* =========================
+   LOVE COUNTER
+========================= */
 
-    confetti();
+function updateCounter(){
+    const start=new Date("2025-02-28T00:00:00+05:30").getTime();
+    let diff=Math.max(0,Date.now()-start);
+
+    $("days").textContent=Math.floor(diff/86400000);
+    $("hours").textContent=Math.floor(diff/3600000)%24;
+    $("minutes").textContent=Math.floor(diff/60000)%60;
+    $("seconds").textContent=Math.floor(diff/1000)%60;
 }
 
-/* LOVE TIMER */
+updateCounter();
+setInterval(updateCounter,1000);
 
-function updateTimer(){
-    const start=new Date("2025-02-28T00:00:00+05:30");
-    const diff=Math.max(0,Date.now()-start.getTime());
+/* =========================
+   OPEN WHEN LETTERS
+========================= */
 
-    const days=Math.floor(diff/86400000);
-    const hours=Math.floor(diff/3600000)%24;
-    const minutes=Math.floor(diff/60000)%60;
-    const seconds=Math.floor(diff/1000)%60;
+const letters=[
+    ["You miss me","Close your eyes and imagine me giving you the biggest hug. I miss you too, my love."],
+    ["You feel sad","It's okay to have a difficult day. You don't have to pretend to be okay. I'm always here."],
+    ["You need motivation","Look how far you've come. I believe in you, and I'm so proud of you."],
+    ["You feel lonely","Even when we are far apart, a little piece of my heart is always with you."],
+    ["You need a hug","Here is a warm, tight, never-ending virtual hug from me to you. 🧸"],
+    ["You can't sleep","Rest your beautiful mind. Tomorrow is another fresh beginning. Sweet dreams, baby."],
+    ["You are angry","Take a deep breath. Give yourself time. We can always talk things through."],
+    ["You need a smile","You are my favourite notification, my favourite conversation and my favourite person."],
+    ["It's your birthday","Today is all about celebrating you. I'm so happy you exist! Happy 19th birthday, love."],
+    ["You doubt yourself","You are capable of wonderful things. Never forget how special and talented you are."]
+];
 
-    document.getElementById("loveTimer").innerHTML=`
-    <div class="time-box">
-        <strong>${days}</strong><small>Days</small>
-    </div>
-    <div class="time-box">
-        <strong>${hours}</strong><small>Hours</small>
-    </div>
-    <div class="time-box">
-        <strong>${minutes}</strong><small>Minutes</small>
-    </div>
-    <div class="time-box">
-        <strong>${seconds}</strong><small>Seconds</small>
-    </div>`;
+$("envelopes").innerHTML=letters.map((l,i)=>`
+<button class="tile" onclick="openLetter(${i})">
+<span class="envelope">💌</span>
+Open when ${l[0].toLowerCase()}
+</button>`).join("");
+
+function openLetter(i){
+    $("openMessage").classList.remove("hidden");
+    $("openMessage").innerHTML=
+        "<h2>"+letters[i][0]+"</h2><p>"+letters[i][1]+"</p>";
+    $("openMessage").scrollIntoView({behavior:"smooth",block:"center"});
 }
 
-updateTimer();
-setInterval(updateTimer,1000);
+/* =========================
+   19 REASONS
+========================= */
 
-/* GAME NAVIGATION */
+const reasons=[
+    "Your beautiful smile.",
+    "The way you make me laugh.",
+    "Your caring heart.",
+    "The little things you do for me.",
+    "The way you listen to me.",
+    "Your cute conversations.",
+    "The comfort I feel with you.",
+    "Your determination.",
+    "The way you understand me.",
+    "Our unforgettable memories.",
+    "The happiness you bring into my life.",
+    "The way you make ordinary moments special.",
+    "Your kindness.",
+    "The way you support me.",
+    "Your silly side.",
+    "The way you make me feel loved.",
+    "The person you are becoming.",
+    "The future memories we will create.",
+    "Simply because you are you."
+];
 
-function openGame(id){
-    document.getElementById("gameMenu")
-    .classList.add("hidden");
+$("reasonList").innerHTML=reasons.map((r,i)=>`
+<div class="card">
+<b>🌼 Reason ${i+1}</b>
+<p>${r}</p>
+</div>`).join("");
 
-    document.querySelectorAll(".game-panel")
-    .forEach(el=>el.classList.remove("active"));
+/* =========================
+   COUPONS
+========================= */
 
-    document.getElementById(id)
-    .classList.add("active");
+const coupons=[
+    "One long hug",
+    "One forehead kiss",
+    "One cute date",
+    "One movie night",
+    "One pampering session",
+    "One favourite snack treat",
+    "One late-night conversation",
+    "One unlimited cuddles day"
+];
 
-    if(id==="puzzleGame") startPuzzle();
-    if(id==="memoryGame") startMemory();
-    if(id==="giftGame") startGifts();
-    if(id==="quizGame") startQuiz();
-    if(id==="wordGame") startWordSearch();
+let redeemed=readStore("sivaCoupons",[]);
 
-    goTo(id);
+function renderCoupons(){
+    $("couponList").innerHTML=coupons.map((c,i)=>`
+    <div class="coupon">
+    <h3>🎟️ ${c}</h3>
+    <button onclick="redeemCoupon(${i})"
+    ${redeemed.includes(i)?"disabled":""}>
+    ${redeemed.includes(i)?"Redeemed ♡":"Redeem Coupon"}
+    </button>
+    </div>`).join("");
 }
 
-function backToGames(){
-    document.querySelectorAll(".game-panel")
-    .forEach(el=>el.classList.remove("active"));
-
-    document.getElementById("gameMenu")
-    .classList.remove("hidden");
-
-    goTo("games");
+function redeemCoupon(i){
+    if(!redeemed.includes(i)){
+        redeemed.push(i);
+        saveStore("sivaCoupons",redeemed);
+        renderCoupons();
+        celebrate();
+    }
 }
 
-/* GAME 1: HEART PUZZLE */
+renderCoupons();
 
-let puzzle=[];
-let moves=0;
+/* =========================
+   SCRATCH CARD
+========================= */
 
-function neighbours(a,b){
-    return Math.abs(Math.floor(a/3)-Math.floor(b/3))+
-           Math.abs(a%3-b%3)===1;
+const canvas=$("scratchCanvas");
+const ctx=canvas.getContext("2d");
+let scratching=false;
+let scratchDone=false;
+let scratchMoves=0;
+
+function resetScratch(){
+    scratchDone=false;
+    scratchMoves=0;
+    scratching=false;
+
+    ctx.globalCompositeOperation="source-over";
+
+    const gradient=ctx.createLinearGradient(0,0,420,180);
+    gradient.addColorStop(0,"#d3a747");
+    gradient.addColorStop(.5,"#f7db85");
+    gradient.addColorStop(1,"#c39135");
+
+    ctx.fillStyle=gradient;
+    ctx.fillRect(0,0,420,180);
+    ctx.fillStyle="#684619";
+    ctx.font="bold 24px Georgia";
+    ctx.textAlign="center";
+    ctx.fillText("Scratch to reveal ♡",210,98);
 }
 
-function startPuzzle(){
-    puzzle=[1,2,3,4,5,6,7,8,0];
-    let previous=-1;
+function scratchAt(e){
+    if(!scratching||scratchDone)return;
 
-    for(let i=0;i<80;i++){
-        const blank=puzzle.indexOf(0);
-        const possible=[];
+    const r=canvas.getBoundingClientRect();
+    const x=(e.clientX-r.left)*420/r.width;
+    const y=(e.clientY-r.top)*180/r.height;
 
-        for(let j=0;j<9;j++){
-            if(neighbours(j,blank)&&j!==previous){
-                possible.push(j);
-            }
+    ctx.globalCompositeOperation="destination-out";
+    ctx.beginPath();
+    ctx.arc(x,y,22,0,Math.PI*2);
+    ctx.fill();
+
+    scratchMoves++;
+
+    if(scratchMoves%12===0){
+        const data=ctx.getImageData(0,0,420,180).data;
+        let clear=0;
+
+        for(let i=3;i<data.length;i+=4){
+            if(data[i]<100)clear++;
         }
 
-        const chosen=possible[
-            Math.floor(Math.random()*possible.length)
-        ];
-
-        [puzzle[blank],puzzle[chosen]]=
-        [puzzle[chosen],puzzle[blank]];
-
-        previous=blank;
-    }
-
-    if(puzzle.join("")==="123456780"){
-        [puzzle[7],puzzle[8]]=[puzzle[8],puzzle[7]];
-    }
-
-    moves=0;
-
-    document.getElementById("puzzleReward")
-    .style.display="none";
-
-    drawPuzzle();
-}
-
-function drawPuzzle(){
-    const board=document.getElementById("puzzleBoard");
-    board.innerHTML="";
-
-    puzzle.forEach((value,index)=>{
-        const tile=document.createElement("button");
-        tile.className="puzzle-tile";
-
-        if(value===0){
-            tile.classList.add("blank");
-            tile.disabled=true;
-        }else{
-            tile.textContent=value===5?"💛":value;
-            if(value===5) tile.classList.add("heart");
+        if(clear/(420*180)>.45){
+            scratchDone=true;
+            ctx.clearRect(0,0,420,180);
+            celebrate();
         }
-
-        tile.onclick=()=>movePuzzle(index);
-        board.appendChild(tile);
-    });
-
-    document.getElementById("puzzleMoves").textContent=
-    "Moves: "+moves;
-}
-
-function movePuzzle(index){
-    const blank=puzzle.indexOf(0);
-
-    if(!neighbours(index,blank)) return;
-
-    [puzzle[index],puzzle[blank]]=
-    [puzzle[blank],puzzle[index]];
-
-    moves++;
-    drawPuzzle();
-
-    if(puzzle.join("")==="123456780"){
-        document.getElementById("puzzleReward")
-        .style.display="block";
-
-        confetti();
     }
 }
 
-/* GAME 2: MEMORY MATCH */
+canvas.addEventListener("pointerdown",e=>{
+    scratching=true;
+    canvas.setPointerCapture(e.pointerId);
+    scratchAt(e);
+});
 
-let firstCard=null;
-let secondCard=null;
-let memoryLock=false;
-let matchedPairs=0;
-let memoryVersion=0;
+canvas.addEventListener("pointermove",scratchAt);
+canvas.addEventListener("pointerup",()=>scratching=false);
+canvas.addEventListener("pointercancel",()=>scratching=false);
 
-function startMemory(){
-    memoryVersion++;
-    firstCard=null;
-    secondCard=null;
-    memoryLock=false;
-    matchedPairs=0;
+/* =========================
+   LOVE VENDING MACHINE
+========================= */
 
-    document.getElementById("memoryReward")
-    .style.display="none";
+const gifts=[
+    "💛 You are my favourite person.",
+    "🧸 You have received one giant hug!",
+    "🌼 You make my world brighter.",
+    "😘 One virtual kiss for you.",
+    "🌙 I would choose you in every lifetime.",
+    "🍫 A sweet treat for my sweetest person.",
+    "✨ You are doing amazing, baby.",
+    "💌 You have unlocked a love delivery.",
+    "🫶 You are my safe place."
+];
 
-    document.getElementById("memoryScore").textContent=
-    "Pairs: 0 / 6";
-
-    const icons=["💛","🌼","🧸","🌙","💌","🍰"];
-    const cards=shuffle([...icons,...icons]);
-
-    const board=document.getElementById("memoryBoard");
-    board.innerHTML="";
-
-    cards.forEach(symbol=>{
-        const tile=document.createElement("button");
-        tile.className="memory-tile";
-        tile.textContent="?";
-        tile.dataset.symbol=symbol;
-        tile.onclick=()=>flipCard(tile);
-        board.appendChild(tile);
-    });
+function vendingGift(){
+    $("vendingMessage").textContent=
+        gifts[Math.floor(Math.random()*gifts.length)];
+    celebrate();
 }
 
-function flipCard(tile){
-    if(memoryLock||
-       tile.classList.contains("open")||
-       tile.classList.contains("matched")) return;
+/* =========================
+   UNIVERSE
+========================= */
 
-    tile.textContent=tile.dataset.symbol;
-    tile.classList.add("open");
+const starMessages=[
+    "You are my sunshine.",
+    "You make my heart feel at home.",
+    "You are my favourite chapter.",
+    "I am proud of you.",
+    "You are my brightest star.",
+    "I love our little world.",
+    "You are my better half.",
+    "My heart feels safe with you.",
+    "Forever looks beautiful with you."
+];
 
-    if(!firstCard){
-        firstCard=tile;
-        return;
-    }
+$("stars").innerHTML=starMessages.map((s,i)=>`
+<button class="star" aria-label="Open star ${i+1}"
+onclick="showStar(${i})">✦</button>
+`).join("");
 
-    secondCard=tile;
-    memoryLock=true;
+function showStar(i){
+    $("starMessage").textContent="✨ "+starMessages[i];
+}
 
-    const a=firstCard;
-    const b=secondCard;
-    const version=memoryVersion;
+/* =========================
+   VIRTUAL HUG
+========================= */
 
-    if(a.dataset.symbol===b.dataset.symbol){
-        a.classList.add("matched");
-        b.classList.add("matched");
+function sendHug(){
+    $("hugBear").textContent="🧸💛🧸";
+    $("hugText").textContent=
+        "A big warm hug from Janani, just for you. ♡";
+    celebrate();
+}
 
-        a.disabled=true;
-        b.disabled=true;
+/* =========================
+   BUCKET LIST
+========================= */
 
-        matchedPairs++;
+const bucketItems=[
+    "Go on a beautiful long drive",
+    "Watch a sunset together",
+    "Celebrate more birthdays together",
+    "Have a movie night",
+    "Visit a new place together",
+    "Take cute Polaroid pictures",
+    "Have a picnic date",
+    "Create more beautiful memories"
+];
 
-        document.getElementById("memoryScore").textContent=
-        "Pairs: "+matchedPairs+" / 6";
+let bucketDone=readStore("sivaBucket",[]);
 
-        firstCard=null;
-        secondCard=null;
-        memoryLock=false;
+function renderBucket(){
+    $("bucketList").innerHTML=bucketItems.map((item,i)=>`
+    <label style="display:flex;gap:10px;align-items:center;
+    font-size:20px;padding:12px 0">
+    <input type="checkbox"
+    ${bucketDone.includes(i)?"checked":""}
+    onchange="toggleBucket(${i},this.checked)">
+    ${item}
+    </label>`).join("");
+}
 
-        if(matchedPairs===6){
-            document.getElementById("memoryReward")
-            .style.display="block";
+function toggleBucket(i,checked){
+    bucketDone=bucketDone.filter(x=>x!==i);
+    if(checked)bucketDone.push(i);
+    saveStore("sivaBucket",bucketDone);
+}
 
-            confetti();
-        }
+renderBucket();
+
+/* =========================
+   SECRET PASSWORD
+========================= */
+
+function unlockSecret(){
+    const password=$("passwordInput").value.trim().toLowerCase();
+
+    if(password==="ammu"){
+        $("passwordInput").value="";
+        $("passwordFeedback").textContent="Unlocked! 💛";
+        go("finalPage");
+        celebrate();
     }else{
-        setTimeout(()=>{
-            if(version!==memoryVersion) return;
-
-            a.textContent="?";
-            b.textContent="?";
-
-            a.classList.remove("open");
-            b.classList.remove("open");
-
-            firstCard=null;
-            secondCard=null;
-            memoryLock=false;
-        },850);
+        $("passwordFeedback").textContent=
+            "Not quite! Try your special nickname. ♡";
     }
 }
 
-/* GAME 3: MYSTERY GIFTS */
-
-const giftMessages=[
-    "💛 You are my forever favourite person.",
-    "🧸 If I could give you one thing, it would be all the happiness in the world.",
-    "🌙 You are my moon on the darkest nights.",
-    "💌 I am so lucky to have you in my life.",
-    "🌼 Your smile is my favourite thing.",
-    "💕 I would choose you in every lifetime."
-];
-
-let openedGifts=0;
-
-function startGifts(){
-    openedGifts=0;
-
-    const board=document.getElementById("giftBoard");
-    board.innerHTML="";
-
-    document.getElementById("giftCount").textContent=
-    "Opened: 0 / 6";
-
-    document.getElementById("giftMessage")
-    .style.display="none";
-
-    document.getElementById("giftReward")
-    .style.display="none";
-
-    const messages=shuffle([...giftMessages]);
-
-    messages.forEach(message=>{
-        const gift=document.createElement("button");
-        gift.className="gift";
-        gift.textContent="🎁";
-
-        gift.onclick=()=>{
-            if(gift.disabled) return;
-
-            gift.disabled=true;
-            gift.textContent="💌";
-            gift.style.animation="none";
-
-            openedGifts++;
-
-            const box=document.getElementById("giftMessage");
-            box.textContent=message;
-            box.style.display="block";
-
-            document.getElementById("giftCount").textContent=
-            "Opened: "+openedGifts+" / 6";
-
-            if(openedGifts===6){
-                document.getElementById("giftReward")
-                .style.display="block";
-
-                confetti();
-            }
-        };
-
-        board.appendChild(gift);
-    });
-}
-
-/* GAME 4: LOVE QUIZ */
-
-const questions=[
-    {
-        q:"When did our love journey begin?",
-        options:[
-            "February 28, 2025",
-            "April 18, 2024",
-            "December 24, 2025"
-        ],
-        answer:0
-    },
-    {
-        q:"When did we first start talking?",
-        options:[
-            "February 14, 2025",
-            "April 18, 2024",
-            "June 10, 2024"
-        ],
-        answer:1
-    },
-    {
-        q:"What birthday are we celebrating now?",
-        options:["18th","20th","19th"],
-        answer:2
-    },
-    {
-        q:"Who is my forever favourite person?",
-        options:[
-            "You, obviously!",
-            "Nobody",
-            "My phone"
-        ],
-        answer:0
-    },
-    {
-        q:"What is my favourite kind of surprise?",
-        options:[
-            "A boring lecture",
-            "A cute romantic surprise",
-            "A homework assignment"
-        ],
-        answer:1
-    },
-    {
-        q:"Who would I choose in every lifetime?",
-        options:["A celebrity","Nobody","You!"],
-        answer:2
-    }
-];
-
-let quizIndex=0;
-let quizScore=0;
-let answered=false;
-
-function startQuiz(){
-    quizIndex=0;
-    quizScore=0;
-    answered=false;
-
-    document.getElementById("quizReward")
-    .style.display="none";
-
-    showQuestion();
-}
-
-function showQuestion(){
-    answered=false;
-
-    const question=questions[quizIndex];
-
-    document.getElementById("quizProgress").textContent=
-    "Question "+(quizIndex+1)+" / "+questions.length;
-
-    document.getElementById("quizQuestion").textContent=
-    question.q;
-
-    document.getElementById("quizFeedback").textContent="";
-
-    document.getElementById("nextQuestion")
-    .classList.add("hidden");
-
-    const options=document.getElementById("quizOptions");
-    options.innerHTML="";
-
-    question.options.forEach((option,index)=>{
-        const button=document.createElement("button");
-        button.className="quiz-option";
-        button.textContent=option;
-        button.onclick=()=>checkAnswer(index);
-        options.appendChild(button);
-    });
-}
-
-function checkAnswer(index){
-    if(answered) return;
-    answered=true;
-
-    const correct=questions[quizIndex].answer;
-    const buttons=document.querySelectorAll(".quiz-option");
-
-    buttons.forEach((button,i)=>{
-        button.disabled=true;
-
-        if(i===correct){
-            button.style.background="#dce9b5";
-        }else if(i===index){
-            button.style.background="#f8d2c8";
-        }
-    });
-
-    if(index===correct){
-        quizScore++;
-
-        document.getElementById("quizFeedback").textContent=
-        "Correct! You know me so well! 💛";
-    }else{
-        document.getElementById("quizFeedback").textContent=
-        "Oops! It's okay, I still love you. 🥺";
-    }
-
-    document.getElementById("nextQuestion")
-    .classList.remove("hidden");
-}
-
-function nextQuiz(){
-    if(!answered) return;
-
-    quizIndex++;
-
-    if(quizIndex<questions.length){
-        showQuestion();
-    }else{
-        document.getElementById("quizQuestion").textContent=
-        "Quiz Completed! 🎉";
-
-        document.getElementById("quizProgress").textContent="";
-        document.getElementById("quizOptions").innerHTML="";
-        document.getElementById("quizFeedback").textContent="";
-
-        document.getElementById("nextQuestion")
-        .classList.add("hidden");
-
-        const reward=document.getElementById("quizReward");
-        reward.style.display="block";
-
-        reward.textContent=
-        "Your score: "+quizScore+" / "+questions.length+
-        " 💛 No matter your score, you're still my favourite person!";
-
-        confetti();
-    }
-}
-
-/* GAME 5: LOVE WORD SEARCH */
-
-const WORD_SIZE=12;
-
-const secretWords=[
-    "LOVE",
-    "SWEETIE",
-    "BETTERHALF",
-    "AMMU",
-    "WIFEY"
-];
-
-const directions=[
-    [0,1],
-    [1,0],
-    [1,1],
-    [-1,1],
-    [0,-1],
-    [-1,0],
-    [-1,-1],
-    [1,-1]
-];
-
-let wordBoard=[];
-let wordLocations={};
-let foundWords=new Set();
-let selectedStart=null;
-
-function createWordBoard(){
-
-    let placed=false;
-
-    // Retry if the words cannot all fit.
-    while(!placed){
-
-        wordBoard=Array.from(
-            {length:WORD_SIZE},
-            ()=>Array(WORD_SIZE).fill("")
-        );
-
-        wordLocations={};
-        placed=true;
-
-        // Place the longest word first.
-        const ordered=[...secretWords]
-        .sort((a,b)=>b.length-a.length);
-
-        for(const word of ordered){
-
-            const possibilities=[];
-
-            for(let r=0;r<WORD_SIZE;r++){
-                for(let c=0;c<WORD_SIZE;c++){
-
-                    for(const [dr,dc] of directions){
-
-                        const endR=r+dr*(word.length-1);
-                        const endC=c+dc*(word.length-1);
-
-                        if(endR<0||endR>=WORD_SIZE||
-                           endC<0||endC>=WORD_SIZE){
-                            continue;
-                        }
-
-                        let valid=true;
-                        const cells=[];
-
-                        for(let i=0;i<word.length;i++){
-
-                            const rr=r+dr*i;
-                            const cc=c+dc*i;
-                            const existing=wordBoard[rr][cc];
-
-                            if(existing!==""&&
-                               existing!==word[i]){
-                                valid=false;
-                                break;
-                            }
-
-                            cells.push([rr,cc]);
-                        }
-
-                        if(valid){
-                            possibilities.push(cells);
-                        }
-                    }
-                }
-            }
-
-            if(possibilities.length===0){
-                placed=false;
-                break;
-            }
-
-            const cells=possibilities[
-                Math.floor(Math.random()*possibilities.length)
-            ];
-
-            cells.forEach(([r,c],i)=>{
-                wordBoard[r][c]=word[i];
-            });
-
-            wordLocations[word]=cells;
-        }
-    }
-
-    // Fill empty spaces with random letters.
-    const alphabet="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-
-    for(let r=0;r<WORD_SIZE;r++){
-        for(let c=0;c<WORD_SIZE;c++){
-
-            if(wordBoard[r][c]===""){
-                wordBoard[r][c]=alphabet[
-                    Math.floor(Math.random()*alphabet.length)
-                ];
-            }
-        }
-    }
-}
-
-function startWordSearch(){
-
-    foundWords=new Set();
-    selectedStart=null;
-
-    document.getElementById("wordReward")
-    .style.display="none";
-
-    document.getElementById("wordStatus").textContent=
-    "Select the first letter.";
-
-    document.getElementById("wordCount").textContent=
-    "Words found: 0 / 5";
-
-    createWordBoard();
-    drawWordBoard();
-    drawWordList();
-}
-
-function drawWordList(){
-
-    const list=document.getElementById("wordList");
-    list.innerHTML="";
-
-    secretWords.forEach(word=>{
-
-        const chip=document.createElement("span");
-        chip.className="word-chip";
-        chip.textContent=word;
-
-        if(foundWords.has(word)){
-            chip.classList.add("done");
-            chip.textContent="✓ "+word;
-        }
-
-        list.appendChild(chip);
-    });
-}
-
-function drawWordBoard(){
-
-    const board=document.getElementById("wordBoard");
-    board.innerHTML="";
-
-    const foundCells=new Set();
-
-    foundWords.forEach(word=>{
-        wordLocations[word].forEach(([r,c])=>{
-            foundCells.add(r+","+c);
+/* =========================
+   GAME 1: WORD SEARCH
+========================= */
+
+function wordGame(){
+    const words=["LOVE","SWEETIE","BETTERHALF","AMMU","WIFEY"];
+    const size=12;
+
+    const grid=Array.from({length:size},()=>Array(size).fill(""));
+
+    const placements=[
+        [0,0,0,1],
+        [2,2,0,1],
+        [5,1,0,1],
+        [7,2,0,1],
+        [10,5,0,1]
+    ];
+
+    words.forEach((word,i)=>{
+        const [r,c,dr,dc]=placements[i];
+        [...word].forEach((ch,j)=>{
+            grid[r+dr*j][c+dc*j]=ch;
         });
     });
 
-    for(let r=0;r<WORD_SIZE;r++){
-        for(let c=0;c<WORD_SIZE;c++){
+    const alphabet="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
-            const cell=document.createElement("button");
+    grid.forEach(row=>row.forEach((ch,i)=>{
+        if(!ch)row[i]=alphabet[Math.floor(Math.random()*26)];
+    }));
 
-            cell.className="word-cell";
-            cell.textContent=wordBoard[r][c];
+    let first=null;
+    let found=[];
+    let selected=[];
 
-            cell.setAttribute(
-                "aria-label",
-                "Row "+(r+1)+", column "+(c+1)+
-                ", letter "+wordBoard[r][c]
-            );
+    $("gameContent").innerHTML=`
+    <p class="center">Tap the first and last letter of each word.</p>
+    <div class="word-grid" id="wordGrid"></div>
+    <div class="word-list" id="wordList"></div>
+    `;
 
-            if(foundCells.has(r+","+c)){
-                cell.classList.add("found");
+    function render(){
+        $("wordGrid").innerHTML=grid.flat().map((ch,i)=>`
+        <button class="letter
+        ${selected.includes(i)?"selected":""}
+        ${found.some(f=>f.cells.includes(i))?"found":""}"
+        onclick="wordTap(${i})">${ch}</button>`).join("");
+
+        $("wordList").innerHTML=words.map(w=>`
+        <span class="word-chip ${found.some(f=>f.word===w)?"done":""}">
+        ${w}</span>`).join("");
+    }
+
+    window.wordTap=function(i){
+        if(first===null){
+            first=i;
+            selected=[i];
+            render();
+            return;
+        }
+
+        const a=first;
+        const b=i;
+        first=null;
+
+        const ar=Math.floor(a/size),ac=a%size;
+        const br=Math.floor(b/size),bc=b%size;
+        const dr=br-ar,dc=bc-ac;
+
+        if(dr!==0&&dc!==0&&Math.abs(dr)!==Math.abs(dc)){
+            selected=[];
+            feedback("Select a straight line.");
+            render();
+            return;
+        }
+
+        const steps=Math.max(Math.abs(dr),Math.abs(dc));
+        const sr=Math.sign(dr),sc=Math.sign(dc);
+        let text="",cells=[];
+
+        for(let k=0;k<=steps;k++){
+            const r=ar+k*sr,c=ac+k*sc;
+            text+=grid[r][c];
+            cells.push(r*size+c);
+        }
+
+        const reverse=[...text].reverse().join("");
+        const word=words.find(w=>w===text||w===reverse);
+
+        if(word&&!found.some(f=>f.word===word)){
+            found.push({word,cells});
+            setScore(found.length*20,found.length===words.length);
+            feedback("Found "+word+"! +20");
+            if(found.length===words.length){
+                feedback("🏆 All words found! 100 points!");
+                celebrate();
+            }
+        }else{
+            feedback("Try another word.");
+        }
+
+        selected=[];
+        render();
+    };
+
+    render();
+}
+
+/* =========================
+   GAME 2: LOVE QUIZ
+========================= */
+
+function quizGame(){
+    const questions=[
+        ["When did our love journey begin?",
+        ["18 April 2024","28 February 2025","1 January 2025"],1],
+
+        ["What is my favourite nickname for you?",
+        ["Ammu","Sir","Boss"],0],
+
+        ["What is this website made with?",
+        ["Homework","Love","Rain"],1],
+
+        ["What do I call you?",
+        ["My better half","A stranger","My teacher"],0],
+
+        ["How many years are we celebrating?",
+        ["17","18","19"],2],
+
+        ["When did we start talking?",
+        ["18 April 2024","28 February 2025","19 May 2026"],0],
+
+        ["What colour is this birthday website?",
+        ["Dark blue","Light yellow","Black"],1],
+
+        ["Who made this surprise?",
+        ["Janani","A robot","Nobody"],0],
+
+        ["What is our forever page about?",
+        ["A game","Our love","A lesson"],1],
+
+        ["What should you do now?",
+        ["Smile","Close your eyes forever","Do homework"],0]
+    ];
+
+    let index=0,points=0,answered=false;
+
+    function show(){
+        if(index>=questions.length){
+            setScore(points,true);
+            $("gameContent").innerHTML=
+                `<div class="center"><h2>Quiz Complete! 💛</h2>
+                <p>Final score: ${points}/100</p></div>`;
+            celebrate();
+            return;
+        }
+
+        answered=false;
+        const q=questions[index];
+
+        $("gameContent").innerHTML=`
+        <p>Question ${index+1} of ${questions.length}</p>
+        <h3>${q[0]}</h3>
+        ${q[1].map((o,i)=>`
+        <button class="option" onclick="quizAnswer(${i})">${o}</button>
+        `).join("")}
+        <button id="nextQuiz" class="hidden"
+        onclick="nextQuiz()">Next →</button>
+        `;
+    }
+
+    window.quizAnswer=function(i){
+        if(answered)return;
+        answered=true;
+
+        const correct=questions[index][2];
+        const buttons=$("gameContent").querySelectorAll(".option");
+
+        buttons[correct].classList.add("good");
+
+        if(i===correct){
+            points+=10;
+            feedback("Correct! +10 💛");
+        }else{
+            buttons[i].classList.add("bad");
+            feedback("The correct answer is highlighted.");
+        }
+
+        buttons.forEach(b=>b.disabled=true);
+        setScore(points);
+        $("nextQuiz").classList.remove("hidden");
+    };
+
+    window.nextQuiz=function(){
+        if(!answered)return;
+        index++;
+        feedback("");
+        show();
+    };
+
+    show();
+}
+
+/* =========================
+   GAME 3: SLIDING PUZZLE
+========================= */
+
+function slideGame(){
+    let tiles=[1,2,3,4,5,6,7,8,0];
+    let moves=0,won=false;
+
+    function legal(a,b){
+        return Math.abs(Math.floor(a/3)-Math.floor(b/3))+
+        Math.abs(a%3-b%3)===1;
+    }
+
+    for(let i=0;i<60;i++){
+        const empty=tiles.indexOf(0);
+        const options=tiles.map((_,j)=>j).filter(j=>legal(j,empty));
+        const pick=options[Math.floor(Math.random()*options.length)];
+        [tiles[empty],tiles[pick]]=[tiles[pick],tiles[empty]];
+    }
+
+    if(tiles.join(",")==="1,2,3,4,5,6,7,8,0"){
+        [tiles[7],tiles[8]]=[tiles[8],tiles[7]];
+    }
+
+    function render(){
+        $("gameContent").innerHTML=`
+        <p class="center">Arrange numbers 1 to 8 in order.
+        Tap a tile next to the empty space.</p>
+        <p class="center">Moves: ${moves}</p>
+        <div class="board slide">
+        ${tiles.map((n,i)=>`
+        <button class="${n===0?"empty":""}"
+        onclick="slideTile(${i})" ${n===0?"disabled":""}>
+        ${n||""}</button>`).join("")}
+        </div>`;
+    }
+
+    window.slideTile=function(i){
+        if(won)return;
+        const empty=tiles.indexOf(0);
+        if(!legal(i,empty))return;
+
+        [tiles[i],tiles[empty]]=[tiles[empty],tiles[i]];
+        moves++;
+
+        if(tiles.join(",")==="1,2,3,4,5,6,7,8,0"){
+            won=true;
+            const points=Math.max(20,100-Math.max(0,moves-15));
+            setScore(points,true);
+            feedback("🏆 Puzzle solved! +"+points);
+            celebrate();
+        }
+
+        render();
+    };
+
+    render();
+}
+
+/* =========================
+   GAME 4: MEMORY MATCH
+========================= */
+
+function shuffle(array){
+    for(let i=array.length-1;i>0;i--){
+        const j=Math.floor(Math.random()*(i+1));
+        [array[i],array[j]]=[array[j],array[i]];
+    }
+    return array;
+}
+
+function memoryGame(){
+    const symbols=["💛","🌼","🧸","🎂","🌙","💌","🎁","🌻"];
+    const cards=shuffle([...symbols,...symbols]);
+
+    let opened=[],matched=[],locked=false,moves=0;
+
+    function render(){
+        $("gameContent").innerHTML=`
+        <p class="center">Match all 8 pairs. Moves: ${moves}</p>
+        <div class="board memory">
+        ${cards.map((c,i)=>{
+            const isOpen=opened.includes(i)||matched.includes(i);
+            return `<button class="${isOpen?"open":""}
+            ${matched.includes(i)?"matched":""}"
+            onclick="memoryTap(${i})"
+            ${matched.includes(i)?"disabled":""}>
+            ${isOpen?c:"♡"}</button>`;
+        }).join("")}
+        </div>`;
+    }
+
+    window.memoryTap=function(i){
+        if(locked||opened.includes(i)||matched.includes(i))return;
+
+        opened.push(i);
+        render();
+
+        if(opened.length===2){
+            moves++;
+            locked=true;
+
+            const [a,b]=opened;
+
+            if(cards[a]===cards[b]){
+                matched.push(a,b);
+                opened=[];
+                locked=false;
+
+                const points=matched.length/2*10;
+                setScore(points,matched.length===16);
+                feedback("Matched! +10");
+
+                if(matched.length===16){
+                    feedback("🏆 All pairs matched! 80 points!");
+                    celebrate();
+                }
+
+                render();
+            }else{
+                later(()=>{
+                    opened=[];
+                    locked=false;
+                    render();
+                },800);
+            }
+        }
+    };
+
+    render();
+}
+
+/* =========================
+   GAME 5: HEART MAZE
+========================= */
+
+function mazeGame(){
+    const maze=[
+        [0,1,0,0,0,0,0],
+        [0,1,0,1,1,1,0],
+        [0,0,0,0,0,1,0],
+        [1,1,1,1,0,1,0],
+        [0,0,0,0,0,1,0],
+        [0,1,1,1,0,0,0],
+        [0,0,0,1,1,1,0]
+    ];
+
+    let r=0,c=0,moves=0,won=false;
+
+    function render(){
+        $("gameContent").innerHTML=`
+        <p class="center">Guide the heart 💛 to the gift 🎁.</p>
+        <div class="maze">
+        ${maze.flatMap((row,ri)=>row.map((v,ci)=>`
+        <div class="maze-cell ${v?"wall":""}">
+        ${ri===r&&ci===c?"💛":ri===6&&ci===6?"🎁":""}
+        </div>`)).join("")}
+        </div>
+        <div class="controls">
+        <span></span><button onclick="mazeMove(-1,0)">↑</button><span></span>
+        <button onclick="mazeMove(0,-1)">←</button>
+        <button onclick="mazeMove(1,0)">↓</button>
+        <button onclick="mazeMove(0,1)">→</button>
+        </div>
+        <p class="center">Moves: ${moves}</p>`;
+    }
+
+    window.mazeMove=function(dr,dc){
+        if(won)return;
+
+        const nr=r+dr,nc=c+dc;
+
+        if(nr<0||nr>6||nc<0||nc>6||maze[nr][nc]===1)return;
+
+        r=nr;c=nc;moves++;
+
+        if(r===6&&c===6){
+            won=true;
+            setScore(100,true);
+            feedback("🏆 You reached the gift! +100");
+            celebrate();
+        }
+
+        render();
+    };
+
+    render();
+}
+
+/* =========================
+   GAME 6: CATCH HEARTS
+========================= */
+
+function catchGame(){
+    let points=0,time=20,finished=false;
+
+    $("gameContent").innerHTML=`
+    <p class="center">Tap as many falling hearts as you can in 20 seconds.</p>
+    <p class="center" id="catchTime">Time: 20s</p>
+    <div class="catch-area" id="catchArea"></div>
+    <div class="center">
+    <button id="catchStart">Start Game</button>
+    </div>`;
+
+    $("catchStart").onclick=function(){
+        this.disabled=true;
+
+        const area=$("catchArea");
+
+        function spawn(){
+            if(finished)return;
+
+            const heart=document.createElement("button");
+            heart.className="falling-heart";
+            heart.textContent="💗";
+            heart.style.left=Math.random()*Math.max(0,area.clientWidth-48)+"px";
+            heart.style.top="0px";
+            area.appendChild(heart);
+
+            let y=0;
+            const timer=setInterval(()=>{
+                if(finished||!heart.isConnected){
+                    clearInterval(timer);
+                    return;
+                }
+
+                y+=4;
+                heart.style.top=y+"px";
+
+                if(y>area.clientHeight-40){
+                    clearInterval(timer);
+                    heart.remove();
+                }
+            },30);
+
+            gameTimers.push(timer);
+
+            heart.onclick=()=>{
+                if(finished)return;
+                clearInterval(timer);
+                heart.remove();
+                points+=5;
+                setScore(points);
+            };
+        }
+
+        spawn();
+
+        const spawnTimer=setInterval(spawn,700);
+        const clock=setInterval(()=>{
+            time--;
+            $("catchTime").textContent="Time: "+time+"s";
+
+            if(time<=0){
+                finished=true;
+                clearInterval(clock);
+                clearInterval(spawnTimer);
+                area.innerHTML="";
+                setScore(points,true);
+                feedback("🏆 Time's up! Score: "+points);
+                celebrate();
+            }
+        },1000);
+
+        gameTimers.push(spawnTimer,clock);
+    };
+}
+
+/* =========================
+   GAME 7: TIC TAC TOE
+========================= */
+
+function tttGame(){
+    let board=Array(9).fill("");
+    let finished=false,waiting=false;
+
+    const lines=[
+        [0,1,2],[3,4,5],[6,7,8],
+        [0,3,6],[1,4,7],[2,5,8],
+        [0,4,8],[2,4,6]
+    ];
+
+    function result(b){
+        for(const [a,c,d] of lines){
+            if(b[a]&&b[a]===b[c]&&b[a]===b[d])return b[a];
+        }
+        return b.every(Boolean)?"draw":null;
+    }
+
+    function render(){
+        $("gameContent").innerHTML=`
+        <p class="center">You are 💛. Computer is 🌙.</p>
+        <div class="board ttt">
+        ${board.map((v,i)=>`
+        <button onclick="tttTap(${i})"
+        ${v||finished||waiting?"disabled":""}>${v}</button>
+        `).join("")}
+        </div>`;
+    }
+
+    function check(){
+        const r=result(board);
+        if(!r)return false;
+
+        finished=true;
+
+        if(r==="💛"){
+            setScore(100,true);
+            feedback("🏆 You won! +100");
+            celebrate();
+        }else if(r==="draw"){
+            setScore(50,true);
+            feedback("It's a draw! +50");
+        }else{
+            setScore(0,true);
+            feedback("Computer won. Try again!");
+        }
+
+        return true;
+    }
+
+    window.tttTap=function(i){
+        if(finished||waiting||board[i])return;
+
+        board[i]="💛";
+
+        if(check()){render();return;}
+
+        waiting=true;
+        render();
+
+        later(()=>{
+            let choices=board.map((v,j)=>v?null:j).filter(v=>v!==null);
+
+            let pick=choices[Math.floor(Math.random()*choices.length)];
+
+            for(const symbol of ["🌙","💛"]){
+                const win=choices.find(j=>{
+                    const test=[...board];
+                    test[j]=symbol;
+                    return result(test)===symbol;
+                });
+
+                if(win!==undefined){
+                    pick=win;
+                    break;
+                }
             }
 
-            if(selectedStart&&
-               selectedStart[0]===r&&
-               selectedStart[1]===c){
-                cell.classList.add("selected");
-            }
+            board[pick]="🌙";
+            waiting=false;
+            check();
+            render();
+        },350);
+    };
 
-            cell.onclick=()=>selectWordCell(r,c);
-            board.appendChild(cell);
-        }
-    }
+    render();
 }
 
-function getLineCells(r1,c1,r2,c2){
+/* =========================
+   GAME 8: LOVE WHEEL
+========================= */
 
-    const rowDiff=r2-r1;
-    const colDiff=c2-c1;
+function wheelGame(){
+    let spinning=false,spun=false;
 
-    // Only straight horizontal, vertical or diagonal lines.
-    if(rowDiff!==0&&colDiff!==0&&
-       Math.abs(rowDiff)!==Math.abs(colDiff)){
-        return [];
-    }
+    const rewards=[
+        "One virtual hug",
+        "One sweet compliment",
+        "One forehead kiss",
+        "One cute date",
+        "One love letter",
+        "One surprise treat"
+    ];
 
-    const dr=Math.sign(rowDiff);
-    const dc=Math.sign(colDiff);
+    $("gameContent").innerHTML=`
+    <div class="center">
+    <p>Spin the wheel to discover your birthday reward.</p>
+    <div style="font-size:26px">▼</div>
+    <div class="wheel" id="loveWheel">💛</div>
+    <button id="spinBtn">Spin the Wheel</button>
+    <p id="wheelReward"></p>
+    </div>`;
 
-    const length=Math.max(
-        Math.abs(rowDiff),
-        Math.abs(colDiff)
-    )+1;
+    $("spinBtn").onclick=function(){
+        if(spinning||spun)return;
 
-    const cells=[];
+        spinning=true;
+        this.disabled=true;
 
-    for(let i=0;i<length;i++){
-        cells.push([r1+dr*i,c1+dc*i]);
-    }
+        const index=Math.floor(Math.random()*rewards.length);
+        const angle=360*5+360-(index*60+30);
 
-    return cells;
+        $("loveWheel").style.transform="rotate("+angle+"deg)";
+
+        later(()=>{
+            spinning=false;
+            spun=true;
+
+            $("wheelReward").textContent="🎁 Your reward: "+rewards[index];
+            setScore(50,true);
+            feedback("Spin complete! +50");
+            celebrate();
+        },3100);
+    };
 }
 
-function sameCells(a,b){
+/* =========================
+   GAME 9: FIND THE TEDDY
+========================= */
 
-    if(a.length!==b.length) return false;
+function teddyGame(){
+    let round=0,points=0,found=false;
 
-    return a.every((cell,i)=>
-        cell[0]===b[i][0]&&cell[1]===b[i][1]
-    );
-}
-
-function selectWordCell(r,c){
-
-    if(foundWords.size===secretWords.length) return;
-
-    const status=document.getElementById("wordStatus");
-
-    // First tap: choose starting letter.
-    if(selectedStart===null){
-
-        selectedStart=[r,c];
-
-        status.textContent=
-        "Now tap the last letter of the word.";
-
-        drawWordBoard();
-        return;
-    }
-
-    // Tap the same letter to cancel selection.
-    if(selectedStart[0]===r&&selectedStart[1]===c){
-
-        selectedStart=null;
-
-        status.textContent="Selection cancelled.";
-        drawWordBoard();
-        return;
-    }
-
-    const cells=getLineCells(
-        selectedStart[0],
-        selectedStart[1],
-        r,c
-    );
-
-    let matchedWord=null;
-
-    for(const word of secretWords){
-
-        if(foundWords.has(word)) continue;
-
-        const location=wordLocations[word];
-
-        if(sameCells(cells,location)||
-           sameCells(cells,[...location].reverse())){
-            matchedWord=word;
-            break;
-        }
-    }
-
-    if(matchedWord){
-
-        foundWords.add(matchedWord);
-
-        status.textContent=
-        "🎉 You found "+matchedWord+"!";
-
-        document.getElementById("wordCount").textContent=
-        "Words found: "+foundWords.size+" / 5";
-
-        drawWordList();
-
-        if(foundWords.size===secretWords.length){
-
-            document.getElementById("wordReward")
-            .style.display="block";
-
-            status.textContent=
-            "💛 You found every word!";
-
-            confetti();
+    function show(){
+        if(round>=5){
+            setScore(points,true);
+            $("gameContent").innerHTML=`
+            <div class="center">
+            <h2>All Teddies Found! 🧸</h2>
+            <p>Final score: ${points}/100</p>
+            </div>`;
+            celebrate();
+            return;
         }
 
-    }else{
+        found=false;
 
-        status.textContent=
-        "Not quite! Try another word. 🥺";
+        const icons=Array(25).fill("🐻");
+        const target=Math.floor(Math.random()*25);
+        icons[target]="🧸";
+
+        $("gameContent").innerHTML=`
+        <p class="center">Round ${round+1} of 5</p>
+        <p class="center">Find the teddy 🧸 among the bears 🐻.</p>
+        <div class="hidden-scene">
+        ${icons.map((v,i)=>`
+        <button onclick="teddyTap(${i},${target})">${v}</button>
+        `).join("")}
+        </div>`;
     }
 
-    selectedStart=null;
-    drawWordBoard();
+    window.teddyTap=function(i,target){
+        if(found)return;
+
+        if(i===target){
+            found=true;
+            points+=20;
+            round++;
+            setScore(points,round===5);
+            feedback("Found the teddy! +20");
+            later(show,400);
+        }else{
+            feedback("Not this one. Keep looking!");
+        }
+    };
+
+    show();
 }
+
+/* =========================
+   INITIALIZE
+========================= */
+
+updateScores();
 
 </script>
 
